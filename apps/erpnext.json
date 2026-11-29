@@ -4,10 +4,18 @@
     {
       "version": "17.0.0-dev",
       "branch": "develop",
-      "commit": "40bbf20cd3f4261467862c84fb0d8356f2e6dd23",
+      "commit": "7499f98092ffea36de5e58a3b2e74fb712640672",
       "frappe_core": ">=17.0.0-dev,<18.0.0",
       "dependencies": {},
       "channel": "nightly"
+    },
+    {
+      "version": "16.61.0",
+      "branch": "version-16",
+      "commit": "d770a3a62e21113b61c0c9fb932ad5ee236b74ef",
+      "frappe_core": ">=16.60.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
     },
     {
       "version": "16.60.0",
