@@ -2,6 +2,14 @@
   "name": "payments",
   "releases": [
     {
+      "version": "16.0.2",
+      "branch": "version-16",
+      "commit": "b51f7a9887e1182d114598f0b8ab3ff06150ca0e",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
       "version": "16.0.1",
       "branch": "version-16",
       "commit": "1978965f38b8a1f0ea30c5f5dfd1c37d4888afe3",
