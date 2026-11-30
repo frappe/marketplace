@@ -34,7 +34,7 @@
     {
       "version": "2.45.2",
       "branch": "develop",
-      "commit": "3bd5f315b6ff05533c444d28ab63698d61a88938",
+      "commit": "dbb3fef5d77f07fe349221c7fac56a4b3ae4eda1",
       "frappe_core": ">=17.0.0-dev,<18.0.0",
       "dependencies": {
         "payments": ">=0.0.1,<18.0.0"
