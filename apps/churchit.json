@@ -4,7 +4,7 @@
     {
       "version": "0.8.0",
       "branch": "version-16",
-      "commit": "bc49cf2482e063eabb461f8e9e2827bae0b325a0",
+      "commit": "b22942155bec32de64431926aa5fb05aef5cc17a",
       "frappe_core": ">=16.0.0,<17.0.0",
       "dependencies": {},
       "channel": "stable"
