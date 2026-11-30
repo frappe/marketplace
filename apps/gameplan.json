@@ -2,6 +2,14 @@
   "name": "gameplan",
   "releases": [
     {
+      "version": "0.1.42",
+      "branch": "develop",
+      "commit": "8eeac536f4793005732908e6f522eaf58ad50026",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
       "version": "0.1.41",
       "branch": "develop",
       "commit": "43afa2b058fdbab6f0c6f58ca4b699ad3b3b0011",
