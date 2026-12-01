@@ -12,6 +12,16 @@
       "channel": "nightly"
     },
     {
+      "version": "16.11.3",
+      "branch": "version-16",
+      "commit": "fe3a98e6b2d65235e32965f75d6fb290fbb99d50",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
       "version": "16.8.1",
       "branch": "version-16",
       "commit": "d420e883a302901349ac184bec8e96f83f2fb240",
