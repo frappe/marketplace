@@ -2049,5 +2049,18 @@
     "category": "Extensions",
     "stars": 0,
     "releases": "apps/closeout.json"
+  },
+  {
+    "name": "carbon_theme",
+    "title": "Carbon Theme for Frappe",
+    "description": "IBM Carbon Design System theme for the Frappe desk, website, login and email",
+    "repo": "https://github.com/Avunu/carbon_theme",
+    "logo_url": "https://raw.githubusercontent.com/Avunu/carbon_theme/version-16/carbon_theme/public/images/carbon_theme-logo.svg",
+    "website": "https://avunu.net/open-source/carbon_theme/",
+    "documentation": "https://docs.avunu.net/carbon-theme/",
+    "categories": ["Themes", "User Interface"],
+    "category": "Extensions",
+    "stars": 0,
+    "releases": "apps/carbon_theme.json"
   }
 ]
