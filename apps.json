@@ -2049,5 +2049,18 @@
     "category": "Extensions",
     "stars": 0,
     "releases": "apps/closeout.json"
+  },
+  {
+    "name": "cloudflare_email_delivery",
+    "title": "Cloudflare Email Delivery",
+    "description": "Send and receive Frappe email through Cloudflare, with no SMTP or IMAP server",
+    "repo": "https://github.com/Avunu/cloudflare_email_delivery",
+    "logo_url": "https://raw.githubusercontent.com/Avunu/cloudflare_email_delivery/version-16/cloudflare_email_delivery/public/images/cloudflare_email_delivery-logo.svg",
+    "website": "https://avunu.net/open-source/cloudflare_email_delivery/",
+    "documentation": "https://docs.avunu.net/cloudflare-email-delivery/",
+    "categories": ["Email", "Communication"],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/cloudflare_email_delivery.json"
   }
 ]
