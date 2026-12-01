@@ -822,7 +822,7 @@
     "title": "WhatsApp",
     "description": "Official WhatsApp integration for Frappe apps, built on Meta's WhatsApp Business Cloud API",
     "repo": "https://github.com/frappe/whatsapp",
-    "logo_url": null,
+    "logo_url": "https://raw.githubusercontent.com/frappe/whatsapp/develop/whatsapp/public/images/logo.svg",
     "website": "https://github.com/frappe/whatsapp",
     "documentation": "https://github.com/frappe/whatsapp/blob/main/README.md",
     "categories": [
