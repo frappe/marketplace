@@ -182,6 +182,8 @@ class GetAppValidator(Validator):
         oom_kills = build_oom_kills()
         try:
             app = App.from_repo(bench, self.target["repo"], self.target["branch"])
+            # The registry name, not the repo's: Pilot finds the marketplace entry by it.
+            app.config.name = self.target["name"]
             self.validate_listed_release(app)
             # As pilot's own get-app: a marketplace app brings its dependencies, a bare repo does not.
             app.install(commit=self.target["commit"], install_dependencies=app.is_marketplace, on_progress=report)

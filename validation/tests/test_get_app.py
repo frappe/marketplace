@@ -1,5 +1,6 @@
 import sys
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -22,6 +23,7 @@ class FakeApp:
         self.is_marketplace = is_marketplace
         self.error = error
         self.calls = []
+        self.config = SimpleNamespace(name="widgets-repo")
 
     def clone(self, on_progress):
         self.calls.append("clone")
@@ -74,6 +76,12 @@ def test_listed_release_is_validated_before_get_app(get_app):
         "validate",
         f"install {commit} with dependencies",
     ]
+
+
+def test_release_is_validated_under_its_registry_name(get_app):
+    app = FakeApp()
+    get_app(app)
+    assert app.config.name == RELEASE["name"]
 
 
 def test_get_app_failure_is_reported(get_app):
