@@ -85,7 +85,14 @@ jobs:
         if: steps.merged.outputs.clean
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} # for the commit-order lookups
-        run: python3 main/validation/auto_merge.py base head --changed-files "$RUNNER_TEMP/changed-files"
+          HEAD_REPO: ${{ github.event.workflow_run.head_repository.full_name }}
+          HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+        run: |
+          args=()
+          if [ "$HEAD_REPO" = "$GITHUB_REPOSITORY" ] && [ "$HEAD_BRANCH" = chore/refresh-stars ]; then
+            args=(--ignore-field stars)
+          fi
+          python3 main/validation/auto_merge.py base head --changed-files "$RUNNER_TEMP/changed-files" "${args[@]}"
 
       # --match-head-commit makes GitHub refuse the merge if the PR moved on
       # after the check above. A label left by an earlier held run goes first.

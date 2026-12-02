@@ -15,7 +15,7 @@ When the Marketplace App Check passes on the PR's latest commit and the PR only:
 The PR waits for a reviewer, with the `held-for-review` label, when its check passed but it:
 
 - changes a file other than `apps.json` and `apps/<app>.json`;
-- changes any field of a listed app's `apps.json` entry, such as `repo`, `website`, `logo_url`, `categories`, `stars` or `developer_contact`;
+- changes any field of a listed app's `apps.json` entry, such as `repo`, `website`, `logo_url`, `categories`, `stars` or `developer_contact` (the daily Refresh stars PR may change `stars` alone);
 - adds a new app that lists itself under `Featured`;
 - removes an app, or lists one twice;
 - advertises a commit that is not ahead of the release already advertised on that branch, or comes from a repo outside GitHub;
