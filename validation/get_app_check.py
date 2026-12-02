@@ -208,8 +208,6 @@ class GetAppValidator(Validator):
         app.validate()
 
     def install_release_dependencies(self, bench) -> None:
-        """A new app is not listed yet, so get-app treats it as a bare repo and installs none of its
-        dependencies; install the listed apps its release names first, as `get-app <name>` would."""
         for name in self.target.get("dependencies", {}):
             resolver = Marketplace(bench).find_app(name)
             dependency = App.from_repo(bench, resolver.repo, resolver.branch)
