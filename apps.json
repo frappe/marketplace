@@ -2049,5 +2049,21 @@
     "category": "Extensions",
     "stars": 0,
     "releases": "apps/closeout.json"
+  },
+  {
+    "name": "orboni_payments",
+    "title": "Orboni Payments",
+    "description": "Crypto payments for ERPNext Payment Requests: USDT, USDC, BTC, ETH and more, paid straight to your own wallets",
+    "repo": "https://github.com/orboni/orboni_payments",
+    "logo_url": "https://orboni.com/favicon.svg",
+    "website": "https://orboni.com",
+    "documentation": "https://orboni.com/docs/erpnext",
+    "categories": [
+      "Integrations",
+      "Payments"
+    ],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/orboni_payments.json"
   }
 ]
