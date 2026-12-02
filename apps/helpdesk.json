@@ -4,7 +4,7 @@
     {
       "version": "17.0.0-dev",
       "branch": "develop",
-      "commit": "3011d854d8fb116ff35dd6b6878fabc50e6d78f1",
+      "commit": "17e4e61c4a254d42e3a5eb140267bacf830a3f0d",
       "frappe_core": ">=17.0.0-dev,<18.0.0",
       "dependencies": {
         "telephony": ">=0.0.1,<1.0.0"
