@@ -2,13 +2,12 @@
   "name": "commera",
   "releases": [
     {
-      "version": "16.0.0-beta.6",
+      "version": "16.0.0-beta.7",
       "branch": "version-16",
-      "commit": "b0e2527ae068b20f79ce9b33da6f0250258c96e2",
+      "commit": "52a6bc6c3e57c7c13a7daa5154e406f62b288552",
       "frappe_core": ">=16.0.0,<17.0.0",
       "dependencies": {
-        "erpnext": ">=16.0.0,<17.0.0",
-        "bwh_payments": ">=0.0.1,<1.0.0"
+        "erpnext": ">=16.0.0,<17.0.0"
       },
       "channel": "stable"
     }
