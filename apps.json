@@ -659,7 +659,7 @@
     "title": "Wiki",
     "description": "Open source knowledge management software",
     "repo": "https://github.com/frappe/wiki",
-    "logo_url": "https://cloud.frappe.io/files/Group 83713.png",
+    "logo_url": "https://raw.githubusercontent.com/frappe/wiki/develop/wiki/public/images/frappe-wiki-logo.svg",
     "website": "https://frappe.io/wiki",
     "documentation": "https://docs.frappe.io/wiki-v2",
     "categories": [
