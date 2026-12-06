@@ -100,7 +100,7 @@
     {
       "version": "2.0.0-dev",
       "branch": "develop",
-      "commit": "b733841249fb79900ef7ce9e3193fa0ef43e9094",
+      "commit": "3c45d42ed5fccd8e1d49ea73adb1f2de98065156",
       "frappe_core": ">=16.0.0-dev,<=17.0.0-dev",
       "dependencies": {},
       "channel": "nightly"
