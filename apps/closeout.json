@@ -2,6 +2,16 @@
   "name": "closeout",
   "releases": [
     {
+      "version": "0.3.0",
+      "branch": "main",
+      "commit": "23de6b50c22fa0871871c5ea789f907116911a71",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
       "version": "0.2.1",
       "branch": "main",
       "commit": "9885b6e4b9aeef6069a0c06f47d2b113571b477d",
