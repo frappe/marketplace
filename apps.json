@@ -2065,5 +2065,20 @@
     "category": "Integrations",
     "stars": 0,
     "releases": "apps/orboni_payments.json"
+  },
+  {
+    "name": "frappe_books",
+    "title": "Frappe Books",
+    "description": "Simple accounting, invoicing and point of sale for small businesses",
+    "repo": "https://github.com/frappe/frappe-books",
+    "logo_url": "https://raw.githubusercontent.com/frappe/frappe-books/develop/frappe_books/public/pwa/icon-512.png",
+    "website": "https://frappe.io/books",
+    "documentation": "https://docs.frappe.io/books",
+    "categories": [
+      "Accounting"
+    ],
+    "category": "Applications",
+    "stars": 0,
+    "releases": "apps/frappe_books.json"
   }
 ]
