@@ -2,6 +2,16 @@
   "name": "lms",
   "releases": [
     {
+      "version": "16.7.0",
+      "branch": "version-16",
+      "commit": "52b8c8c6e5e3193d9339d6cb43700131ddf14b83",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "payments": ">=0.0.1,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
       "version": "16.6.0",
       "branch": "version-16",
       "commit": "5c91ba5af38009382de18768daccd3b428094702",
