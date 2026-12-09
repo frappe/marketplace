@@ -10,6 +10,14 @@
       "channel": "nightly"
     },
     {
+      "version": "16.63.0",
+      "branch": "version-16",
+      "commit": "316a03a7b660b672b40f23c75c920128a924669e",
+      "frappe_core": ">=16.60.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
       "version": "16.62.0",
       "branch": "version-16",
       "commit": "76df2a3f07707d8741862b28f2dfa18078763580",
