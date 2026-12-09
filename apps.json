@@ -2065,5 +2065,44 @@
     "category": "Integrations",
     "stars": 0,
     "releases": "apps/orboni_payments.json"
+  },
+  {
+    "name": "indiamart_erpnext_integration",
+    "title": "Indiamart ERPNext Integration",
+    "description": "Automatically pull purchase inquires from indiamart and create leads in ERPNext",
+    "repo": "https://github.com/ashish-greycube/indiamart_erpnext_integration",
+    "logo_url": "https://cloud.frappe.io/files/indiamart_greycube_in.webp",
+    "website": "https://greycube.in",
+    "documentation": "https://greycube.in/frappe-marketplace-indiamart-erpnext-crm-lead-integration",
+    "categories": ["Integrations"],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/indiamart_erpnext_integration.json"
+  },
+  {
+    "name": "tally_migration",
+    "title": "Tally Migration",
+    "description": "App helps to migrate from Tally to ERPNext",
+    "repo": "https://github.com/ashish-greycube/tally_migration",
+    "logo_url": "https://cloud.frappe.io/files/tally_greycube_in.webp",
+    "website": "https://greycube.in",
+    "documentation": "https://greycube.in/blog/Upgrade/seamless-migration-from-tally-prime-to-erpnext-with-one-click-automation",
+    "categories": ["Integrations", "Extension"],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/tally_migration.json"
+  },
+  {
+    "name": "petpooja",
+    "title": "Petpooja",
+    "description": "GreyCube.in app that integrates PetPooja POS with ERPNext, converting PetPooja orders from POS, Zomato, and Swiggy into Sales Invoices",
+    "repo": "https://github.com/ashish-greycube/petpooja",
+    "logo_url": "https://cloud.frappe.io/files/petpooja_greycube_in.webp",
+    "website": "https://greycube.in",
+    "documentation": "https://greycube.in/blog/integration/pos-to-erp-connecting-the-dots-with-pet-pooja-and-erpnext",
+    "categories": ["Integrations"],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/petpooja.json"
   }
 ]

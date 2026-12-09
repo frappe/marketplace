@@ -1,0 +1,15 @@
+{
+  "name": "indiamart_erpnext_integration",
+  "releases": [
+    {
+      "version": "0.14.0",
+      "branch": "version-16",
+      "commit": "31841132e1f16d47cc813e2e8d1f77912bdf5744",
+      "frappe_core": ">=15.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=15.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    }
+  ]
+}
