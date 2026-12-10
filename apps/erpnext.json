@@ -50,6 +50,14 @@
       "channel": "stable"
     },
     {
+      "version": "16.51.2",
+      "branch": "version-16-hotfix",
+      "commit": "92a5edf0db6d246dc9fd42665cac5165d416bd66",
+      "frappe_core": ">=16.60.0,<17.0.0",
+      "dependencies": {},
+      "channel": "nightly"
+    },
+    {
       "version": "16.37.0",
       "branch": "version-16",
       "commit": "af63cde4941570ec7b9e12422c68302762cfcf91",
