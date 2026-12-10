@@ -1,0 +1,13 @@
+{
+  "name": "sketchboard",
+  "releases": [
+    {
+      "version": "0.1.0",
+      "branch": "main",
+      "commit": "84ae325d3e78245fddcb86864cf547530079dd1e",
+      "frappe_core": ">=15.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    }
+  ]
+}
