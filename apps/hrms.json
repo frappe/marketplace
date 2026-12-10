@@ -50,26 +50,6 @@
         "erpnext": ">=16.0.0,<17.0.0"
       },
       "channel": "stable"
-    },
-    {
-      "version": "15.64.12",
-      "branch": "version-15",
-      "commit": "845a2c4e500a1a500552591cd1acfa043f5830c2",
-      "frappe_core": ">=15.0.0,<16.0.0",
-      "dependencies": {
-        "erpnext": ">=15.0.0,<16.0.0"
-      },
-      "channel": "stable"
-    },
-    {
-      "version": "15.64.2",
-      "branch": "version-15",
-      "commit": "2238ff627439b0ca0b02badbebed7ffd00273637",
-      "frappe_core": ">=15.0.0,<16.0.0",
-      "dependencies": {
-        "erpnext": ">=15.0.0,<16.0.0"
-      },
-      "channel": "stable"
     }
   ]
 }
