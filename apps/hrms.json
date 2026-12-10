@@ -34,7 +34,7 @@
     {
       "version": "16.60.1",
       "branch": "version-16-hotfix",
-      "commit": "3ec038dd19b030ff8df3e9650ed591656654cfb9",
+      "commit": "6bb2eacc6fc676df4511fd065cf76876fdfcdd9e",
       "frappe_core": ">=16.60.0,<17.0.0",
       "dependencies": {
         "erpnext": ">=16.50.0,<17.0.0"
