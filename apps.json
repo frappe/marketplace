@@ -2080,5 +2080,20 @@
     "category": "Applications",
     "stars": 0,
     "releases": "apps/frappe_books.json"
+  },
+  {
+    "name": "sketchboard",
+    "title": "Sketchboard",
+    "description": "Excalidraw whiteboards inside the Frappe desk",
+    "repo": "https://github.com/jeshani/sketchboard",
+    "logo_url": "https://raw.githubusercontent.com/jeshani/sketchboard/main/sketchboard/public/images/logo.png",
+    "website": "https://github.com/jeshani/sketchboard",
+    "documentation": "https://github.com/jeshani/sketchboard/blob/main/README.md",
+    "categories": [
+      "Productivity"
+    ],
+    "category": "Utilities",
+    "stars": 0,
+    "releases": "apps/sketchboard.json"
   }
 ]
