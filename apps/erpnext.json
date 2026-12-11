@@ -4,10 +4,26 @@
     {
       "version": "17.0.0-dev",
       "branch": "develop",
-      "commit": "7499f98092ffea36de5e58a3b2e74fb712640672",
+      "commit": "e2a11a033ed330eb7ce1cb35368a98b7915afcce",
       "frappe_core": ">=17.0.0-dev,<18.0.0",
       "dependencies": {},
       "channel": "nightly"
+    },
+    {
+      "version": "16.63.0",
+      "branch": "version-16",
+      "commit": "316a03a7b660b672b40f23c75c920128a924669e",
+      "frappe_core": ">=16.60.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "16.62.0",
+      "branch": "version-16",
+      "commit": "76df2a3f07707d8741862b28f2dfa18078763580",
+      "frappe_core": ">=16.60.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
     },
     {
       "version": "16.61.0",
@@ -32,6 +48,14 @@
       "frappe_core": ">=16.55.0,<17.0.0",
       "dependencies": {},
       "channel": "stable"
+    },
+    {
+      "version": "16.51.2",
+      "branch": "version-16-hotfix",
+      "commit": "92a5edf0db6d246dc9fd42665cac5165d416bd66",
+      "frappe_core": ">=16.60.0,<17.0.0",
+      "dependencies": {},
+      "channel": "nightly"
     },
     {
       "version": "16.37.0",

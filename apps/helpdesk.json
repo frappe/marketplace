@@ -4,12 +4,22 @@
     {
       "version": "17.0.0-dev",
       "branch": "develop",
-      "commit": "2a27b06369d48f86650fe2fd5c793823f8b5817f",
+      "commit": "cb78ca10975ccff1e0ce5d3537e766099a76092b",
       "frappe_core": ">=17.0.0-dev,<18.0.0",
       "dependencies": {
         "telephony": ">=0.0.1,<1.0.0"
       },
       "channel": "nightly"
+    },
+    {
+      "version": "16.3.0",
+      "branch": "version-16",
+      "commit": "937f42f453c59e0ab4267360a50b687f6d5b3f45",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "telephony": ">=0.0.1,<1.0.0"
+      },
+      "channel": "stable"
     },
     {
       "version": "16.2.2",
