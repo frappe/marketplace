@@ -659,7 +659,7 @@
     "title": "Wiki",
     "description": "Open source knowledge management software",
     "repo": "https://github.com/frappe/wiki",
-    "logo_url": "https://cloud.frappe.io/files/Group 83713.png",
+    "logo_url": "https://raw.githubusercontent.com/frappe/wiki/develop/wiki/public/images/frappe-wiki-logo.svg",
     "website": "https://frappe.io/wiki",
     "documentation": "https://docs.frappe.io/wiki-v2",
     "categories": [
@@ -822,7 +822,7 @@
     "title": "WhatsApp",
     "description": "Official WhatsApp integration for Frappe apps, built on Meta's WhatsApp Business Cloud API",
     "repo": "https://github.com/frappe/whatsapp",
-    "logo_url": null,
+    "logo_url": "https://raw.githubusercontent.com/frappe/whatsapp/develop/whatsapp/public/images/logo.svg",
     "website": "https://github.com/frappe/whatsapp",
     "documentation": "https://github.com/frappe/whatsapp/blob/main/README.md",
     "categories": [
@@ -2062,5 +2062,67 @@
     "category": "Integrations",
     "stars": 0,
     "releases": "apps/jwt_bearer_auth.json"
+  },
+  {
+    "name": "orboni_payments",
+    "title": "Orboni Payments",
+    "description": "Crypto payments for ERPNext Payment Requests: USDT, USDC, BTC, ETH and more, paid straight to your own wallets",
+    "repo": "https://github.com/orboni/orboni_payments",
+    "logo_url": "https://orboni.com/favicon.svg",
+    "website": "https://orboni.com",
+    "documentation": "https://orboni.com/docs/erpnext",
+    "categories": [
+      "Integrations",
+      "Payments"
+    ],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/orboni_payments.json"
+  },
+  {
+    "name": "frappe_books",
+    "title": "Frappe Books",
+    "description": "Simple accounting, invoicing and point of sale for small businesses",
+    "repo": "https://github.com/frappe/frappe-books",
+    "logo_url": "https://raw.githubusercontent.com/frappe/frappe-books/develop/frappe_books/public/pwa/icon-512.png",
+    "website": "https://frappe.io/books",
+    "documentation": "https://docs.frappe.io/books",
+    "categories": [
+      "Accounting"
+    ],
+    "category": "Applications",
+    "stars": 0,
+    "releases": "apps/frappe_books.json"
+  },
+  {
+    "name": "sketchboard",
+    "title": "Sketchboard",
+    "description": "Excalidraw whiteboards inside the Frappe desk",
+    "repo": "https://github.com/jeshani/sketchboard",
+    "logo_url": "https://raw.githubusercontent.com/jeshani/sketchboard/main/sketchboard/public/images/logo.png",
+    "website": "https://github.com/jeshani/sketchboard",
+    "documentation": "https://github.com/jeshani/sketchboard/blob/main/README.md",
+    "categories": [
+      "Productivity"
+    ],
+    "category": "Utilities",
+    "stars": 0,
+    "releases": "apps/sketchboard.json"
+  },
+  {
+    "name": "commera",
+    "title": "Commera",
+    "description": "Open Source E-commerce Platform, powered by ERPNext",
+    "repo": "https://github.com/bwhtech/commera",
+    "logo_url": "https://raw.githubusercontent.com/bwhtech/commera/develop/commera/public/images/commera.svg",
+    "website": "https://github.com/bwhtech/commera",
+    "documentation": "https://docs.bwh.tech/commera",
+    "categories": [
+      "E-Commerce",
+      "Business"
+    ],
+    "category": "Applications",
+    "stars": 0,
+    "releases": "apps/commera.json"
   }
 ]

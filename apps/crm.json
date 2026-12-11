@@ -2,6 +2,38 @@
   "name": "crm",
   "releases": [
     {
+      "version": "16.8.0",
+      "branch": "version-16",
+      "commit": "b625726a5a02a1610c8e4d79ddc907a5a7220638",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "16.7.0",
+      "branch": "version-16",
+      "commit": "8daa5cab2363f87a3de3be240b367eb75b3c61b0",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "16.6.0",
+      "branch": "version-16",
+      "commit": "537abc0d6fbc4fe55e3f94280ce4e02c1bf26178",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "16.5.1",
+      "branch": "version-16",
+      "commit": "111a788146d720f54c53ab311ff7b1d3f32844c1",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
       "version": "16.5.0",
       "branch": "version-16",
       "commit": "5c94d58af7a769bcb05fcb5ca72899ecd76592f9",
@@ -76,8 +108,8 @@
     {
       "version": "2.0.0-dev",
       "branch": "develop",
-      "commit": "dc1f82a03d832f802ca2051edf12af6d0e140c40",
-      "frappe_core": ">=16.0.0-dev,<=17.0.0-dev",
+      "commit": "d38ab03ca6d3379c2a487c7341f1ef36c3a21999",
+      "frappe_core": ">=16.63.0,<=17.0.0-dev",
       "dependencies": {},
       "channel": "nightly"
     },

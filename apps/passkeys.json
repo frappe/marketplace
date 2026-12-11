@@ -2,6 +2,14 @@
   "name": "passkeys",
   "releases": [
     {
+      "version": "16.0.11",
+      "branch": "version-16",
+      "commit": "c4cbd5bc5ed1f908081be39021d0523d49ba831b",
+      "frappe_core": ">=16.18.3,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
       "version": "16.0.10",
       "branch": "version-16",
       "commit": "b7d5d2d7c6e5925485a2c6e00f2f4ca72293230e",

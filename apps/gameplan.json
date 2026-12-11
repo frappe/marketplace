@@ -2,6 +2,126 @@
   "name": "gameplan",
   "releases": [
     {
+      "version": "0.1.54",
+      "branch": "develop",
+      "commit": "48dd74a92d9be13c6d5e9ba1876b4e911b3c9c46",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.53",
+      "branch": "develop",
+      "commit": "ee7f3e8fea4abd2369bf71638f4d61d6a0b6d0df",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.52",
+      "branch": "develop",
+      "commit": "49bb812a652512b2e4554f064c54a884a63bff04",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.51",
+      "branch": "develop",
+      "commit": "7f818aec7dec0cf7b29a763949c77803abb377cd",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.50",
+      "branch": "develop",
+      "commit": "91284ef092ddd2bb03f9ee55b2b1735e1623bf5d",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.49",
+      "branch": "develop",
+      "commit": "e070be62a7ce9bd8e27f7cd5f457921a11f5b0d8",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.48",
+      "branch": "develop",
+      "commit": "3a30c762263c3db3bf883f276b0b144d7a847ba8",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.47",
+      "branch": "develop",
+      "commit": "9008fef274e171a41fcc806342890a55b326896a",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.46",
+      "branch": "develop",
+      "commit": "e2607d0e95fd565233897f9d3fec9722f5b6c0d0",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.45",
+      "branch": "develop",
+      "commit": "d38d7c554b8fa6158873c584110faaa4f0387134",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.43",
+      "branch": "develop",
+      "commit": "1d706c71f53ed8e943f8c2e643ec7162c50067b5",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.42",
+      "branch": "develop",
+      "commit": "8eeac536f4793005732908e6f522eaf58ad50026",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.41",
+      "branch": "develop",
+      "commit": "43afa2b058fdbab6f0c6f58ca4b699ad3b3b0011",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.40",
+      "branch": "develop",
+      "commit": "f35aa52c60de151fd160ad74b948d7f13f7ee753",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.39",
+      "branch": "develop",
+      "commit": "b4cf49a000769d2a9f18b6884e4ffc429ad28a38",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
       "version": "0.1.38",
       "branch": "develop",
       "commit": "56df39c9c54cc32c4ecf84eefb318765ea085885",
