@@ -2051,6 +2051,19 @@
     "releases": "apps/closeout.json"
   },
   {
+    "name": "jwt_bearer_auth",
+    "title": "JWT Bearer Authentication",
+    "description": "JWT single sign-on for Frappe via Cloudflare Access or another JWKS provider",
+    "repo": "https://github.com/Avunu/jwt_bearer_auth",
+    "logo_url": "https://raw.githubusercontent.com/Avunu/jwt_bearer_auth/version-16/jwt_bearer_auth/public/images/jwt_bearer_auth-logo.svg",
+    "website": "https://avunu.net/open-source/jwt_bearer_auth/",
+    "documentation": "https://docs.avunu.net/jwt-bearer-auth/",
+    "categories": ["Authentication", "Security"],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/jwt_bearer_auth.json"
+  },
+  {
     "name": "orboni_payments",
     "title": "Orboni Payments",
     "description": "Crypto payments for ERPNext Payment Requests: USDT, USDC, BTC, ETH and more, paid straight to your own wallets",
