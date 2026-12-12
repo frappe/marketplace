@@ -100,6 +100,23 @@ def test_change_to_a_listed_apps_entry_needs_a_reviewer(registries, field, value
     assert blockers(base, head, ["apps.json"]) == [f"it changes lms's {field} in apps.json"]
 
 
+def test_ignored_field_change_merges(registries):
+    base, head = registries
+    index = read_index(head)
+    index[0]["stars"] = 999999
+    write_index(head, index)
+    assert get_merge_blockers(base, head, ["apps.json"], always_ahead, frozenset({"stars"})) == []
+
+
+def test_ignored_field_still_holds_other_changes(registries):
+    base, head = registries
+    index = read_index(head)
+    index[0] = {**index[0], "stars": 999999, "website": "https://example.com/phish"}
+    write_index(head, index)
+    blockers = get_merge_blockers(base, head, ["apps.json"], always_ahead, frozenset({"stars"}))
+    assert blockers == ["it changes lms's website in apps.json"]
+
+
 @pytest.mark.parametrize(
     ("base_contact", "head_contact"), [("dev@frappe.io", "attacker@example.com"), ("dev@frappe.io", None)]
 )
