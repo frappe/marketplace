@@ -557,7 +557,9 @@
     "logo_url": "https://cloud.frappe.io/files/education.svg",
     "website": "https://frappe.io/education",
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
-    "categories": [],
+    "categories": [
+      "Education"
+    ],
     "category": "Applications",
     "stars": 536,
     "releases": "apps/education.json"

@@ -11,6 +11,16 @@
     },
     {
       "version": "16.0.1",
+      "branch": "version-16-hotfix",
+      "commit": "4d1655dfa8783ac70e793180f3800a8c1a2dfb1a",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.0.0,<17.0.0"
+      },
+      "channel": "nightly"
+    },
+    {
+      "version": "16.0.1",
       "branch": "version-16",
       "commit": "22e0910d8b4188f17b76e58d7b434354ce5a0e58",
       "frappe_core": ">=16.0.0,<17.0.0",
