@@ -2,6 +2,14 @@
   "name": "insights",
   "releases": [
     {
+      "version": "3.51.0",
+      "branch": "version-3",
+      "commit": "4684507f5dcba741c6fee74b1477b9c41b0bd0c5",
+      "frappe_core": ">=15.0.0,<18.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
       "version": "3.50.0-dev",
       "branch": "develop",
       "commit": "be410c224902cc14385e98a0410ef8b56dcd0d08",

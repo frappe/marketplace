@@ -2,6 +2,36 @@
   "name": "lms",
   "releases": [
     {
+      "version": "16.7.0",
+      "branch": "version-16",
+      "commit": "52b8c8c6e5e3193d9339d6cb43700131ddf14b83",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "payments": ">=0.0.1,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
+      "version": "16.6.0",
+      "branch": "version-16",
+      "commit": "5c91ba5af38009382de18768daccd3b428094702",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "payments": ">=0.0.1,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
+      "version": "16.5.0",
+      "branch": "version-16",
+      "commit": "b2aa43580f583d5c07cec286f2ed02af473febea",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "payments": ">=0.0.1,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
       "version": "16.4.0",
       "branch": "version-16",
       "commit": "3375b24109b8a8cf64f71c3ebc4870605d1cac89",
@@ -34,7 +64,7 @@
     {
       "version": "2.45.2",
       "branch": "develop",
-      "commit": "adb19c73a3d884b9dc84794475ece8330275b329",
+      "commit": "37f5b76a7a14c92e4f39af18cee2dd8bbaf20f28",
       "frappe_core": ">=17.0.0-dev,<18.0.0",
       "dependencies": {
         "payments": ">=0.0.1,<18.0.0"

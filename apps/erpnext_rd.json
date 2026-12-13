@@ -2,6 +2,16 @@
   "name": "erpnext_rd",
   "releases": [
     {
+      "version": "0.7.0",
+      "branch": "version-16",
+      "commit": "0525c33cb67bbaf4df375d5aa2c80783038c2c9a",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
       "version": "0.5.5",
       "branch": "version-16",
       "commit": "d0fe3424fb3ef66d99875cc2ae273d0cd88b7dcd",

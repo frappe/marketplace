@@ -2,6 +2,14 @@
   "name": "wiki",
   "releases": [
     {
+      "version": "3.6.0",
+      "branch": "develop",
+      "commit": "7edffad95702c9f54e63da0ad9a89594135b3cb5",
+      "frappe_core": ">=15.0.0,<=17.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
       "version": "3.3.0",
       "branch": "develop",
       "commit": "15c03ba015811ca5d8c26b123109eb40677bf91c",

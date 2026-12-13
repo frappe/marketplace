@@ -1,0 +1,29 @@
+{
+  "name": "frappe_books",
+  "releases": [
+    {
+      "version": "17.0.0-dev",
+      "branch": "develop",
+      "commit": "6631f1db110e0d6e74ca22489928f02aec474020",
+      "frappe_core": ">=17.0.0-dev,<18.0.0",
+      "dependencies": {},
+      "channel": "nightly"
+    },
+    {
+      "version": "16.3.0",
+      "branch": "version-16",
+      "commit": "f4f47c7c9dbb76207891e09b6028405101d240bf",
+      "frappe_core": ">=16.56.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "16.2.5",
+      "branch": "version-16",
+      "commit": "acb02a38ed3da0a5f6d0fae0694cc18021b7f3e7",
+      "frappe_core": ">=16.56.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    }
+  ]
+}
