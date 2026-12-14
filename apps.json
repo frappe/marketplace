@@ -2233,5 +2233,18 @@
     "category": "Extensions",
     "stars": 0,
     "releases": "apps/import_lc.json"
+  },
+  {
+    "name": "atlas",
+    "title": "Atlas",
+    "description": "Virtual machine management for Frappe Cloud",
+    "repo": "https://github.com/frappe/atlas",
+    "logo_url": "https://raw.githubusercontent.com/frappe/atlas/develop/.github/assets/logo.svg",
+    "website": "https://github.com/frappe/atlas",
+    "documentation": "https://frappe.github.io/atlas/",
+    "categories": ["Infrastructure"],
+    "category": "Developer Tools",
+    "stars": 0,
+    "releases": "apps/atlas.json"
   }
 ]
