@@ -43,7 +43,13 @@ FEATURED = "Featured"
 CommitOrder = Callable[[str, str, str], str]
 
 
-def get_merge_blockers(base: Path, head: Path, changed_files: list[str], get_commit_order: CommitOrder) -> list[str]:
+def get_merge_blockers(
+    base: Path,
+    head: Path,
+    changed_files: list[str],
+    get_commit_order: CommitOrder,
+    ignored_fields: frozenset[str] = frozenset(),
+) -> list[str]:
     """Why the PR needs a reviewer; empty when it may merge on its own."""
     outside = [path for path in changed_files if not REGISTRY_FILE.fullmatch(path)]
     if outside or not changed_files:
@@ -51,21 +57,23 @@ def get_merge_blockers(base: Path, head: Path, changed_files: list[str], get_com
 
     head_entries = read_json(head / "apps.json")
     base_index, head_index = index_by_name(read_json(base / "apps.json")), index_by_name(head_entries)
-    blockers = get_index_blockers(base_index, head_index, head_entries)
+    blockers = get_index_blockers(base_index, head_index, head_entries, ignored_fields)
     for path in changed_files:
         if name := REGISTRY_FILE.fullmatch(path).group(1):
             blockers += get_releases_file_blockers(base, head, name, base_index, head_index, get_commit_order)
     return blockers
 
 
-def get_index_blockers(base_index: dict, head_index: dict, head_entries: list[dict]) -> list[str]:
+def get_index_blockers(
+    base_index: dict, head_index: dict, head_entries: list[dict], ignored_fields: frozenset[str]
+) -> list[str]:
     """A listed app's entry stays as it is, since the check validates none of its fields,
     and a new app does not feature itself."""
     blockers = [f"apps.json lists {name} more than once" for name, count in count_names(head_entries) if count > 1]
     for name, entry in base_index.items():
         if name not in head_index:
             blockers.append(f"it removes {name} from apps.json")
-        elif changed := get_changed_fields(entry, head_index[name]):
+        elif changed := get_changed_fields(entry, head_index[name], ignored_fields):
             blockers.append(f"it changes {name}'s {', '.join(changed)} in apps.json")
     blockers += [
         f"new app {name} claims the {FEATURED} category"
@@ -144,8 +152,9 @@ def get_github_repo(repo: str) -> str:
     return "/".join(parts)
 
 
-def get_changed_fields(base: dict, head: dict) -> list[str]:
-    return sorted(key for key in base.keys() | head.keys() if base.get(key) != head.get(key))
+def get_changed_fields(base: dict, head: dict, ignored_fields: frozenset[str]) -> list[str]:
+    keys = (base.keys() | head.keys()) - ignored_fields
+    return sorted(key for key in keys if base.get(key) != head.get(key))
 
 
 def describe(release: dict) -> str:
@@ -173,10 +182,12 @@ def main() -> None:
     parser.add_argument("base", type=Path, help="registry at the PR's base branch")
     parser.add_argument("head", type=Path, help="registry at the PR's head commit")
     parser.add_argument("--changed-files", type=Path, required=True, help="file listing the PR's changed paths")
+    parser.add_argument("--ignore-field", action="append", default=[], help="apps.json field a change to may merge")
     args = parser.parse_args()
 
     changed_files = args.changed_files.read_text().split()
-    blockers = get_merge_blockers(args.base, args.head, changed_files, get_github_commit_order)
+    ignored_fields = frozenset(args.ignore_field)
+    blockers = get_merge_blockers(args.base, args.head, changed_files, get_github_commit_order, ignored_fields)
     for blocker in blockers:
         print(f"Held for review: {blocker}.")
     if not blockers:
