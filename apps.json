@@ -2124,5 +2124,114 @@
     "category": "Applications",
     "stars": 0,
     "releases": "apps/commera.json"
+  },
+  {
+    "name": "ai_resume_shortener",
+    "title": "AI Resume Shortener",
+    "description": "AI-powered resume screening, ATS scoring and interview questions for Frappe HR",
+    "repo": "https://github.com/invento-software-limited/ai_resume_shortener",
+    "logo_url": "https://cloud.frappe.io/files/logoc6b1c9.webp",
+    "website": "https://invento-software-limited.github.io/ai_resume_shortener/",
+    "documentation": "https://invento-software-limited.github.io/ai_resume_shortener/",
+    "categories": [
+      "Human Resources",
+      "AI"
+    ],
+    "category": "Extensions",
+    "stars": 0,
+    "releases": "apps/ai_resume_shortener.json"
+  },
+  {
+    "name": "company_global_filter",
+    "title": "Company Global Filter",
+    "description": "Automatically applies company-level filters across Frappe and ERPNext",
+    "repo": "https://github.com/invento-software-limited/Company-Global-Filter",
+    "logo_url": "https://cloud.frappe.io/files/logo-cgf-removebg-preview.webp",
+    "website": "https://invento-software-limited.github.io/Company-Global-Filter/",
+    "documentation": "https://invento-software-limited.github.io/Company-Global-Filter/",
+    "categories": [
+      "Utilities"
+    ],
+    "category": "Utilities",
+    "stars": 0,
+    "releases": "apps/company_global_filter.json"
+  },
+  {
+    "name": "epcforge",
+    "title": "EPCForge: BOQ & Project Control for ERPNext",
+    "description": "Connect BOQs, project tasks, material requests and milestone billing in ERPNext",
+    "repo": "https://github.com/invento-software-limited/epcforge",
+    "logo_url": "https://cloud.frappe.io/files/epcforge-icon-contrast.webp",
+    "website": "https://invento.com.bd/epcforge-erpnext-boq-project-control/",
+    "documentation": "https://invento-software-limited.github.io/epcforge/",
+    "categories": [
+      "Business"
+    ],
+    "category": "Extensions",
+    "stars": 0,
+    "releases": "apps/epcforge.json"
+  },
+  {
+    "name": "export_lc",
+    "title": "Export LC",
+    "description": "Track export and back to back LCs inside ERPNext, end to end",
+    "repo": "https://github.com/invento-software-limited/export-lc",
+    "logo_url": "https://cloud.frappe.io/files/export_lc_logo.webp",
+    "website": "https://invento.com.bd/import-export-lc-management-erpnext/",
+    "documentation": "https://github.com/invento-software-limited/export-lc/blob/version-16/README.md",
+    "categories": [
+      "Accounting",
+      "Business"
+    ],
+    "category": "Extensions",
+    "stars": 0,
+    "releases": "apps/export_lc.json"
+  },
+  {
+    "name": "frappe_seo",
+    "title": "Frappe SEO",
+    "description": "All-in-one SEO suite for Frappe websites",
+    "repo": "https://github.com/invento-software-limited/frappe_seo",
+    "logo_url": "https://cloud.frappe.io/files/seo_logo.webp",
+    "website": "https://invento-software-limited.github.io/frappe_seo/",
+    "documentation": "https://invento-software-limited.github.io/frappe_seo/",
+    "categories": [
+      "Website"
+    ],
+    "category": "Extensions",
+    "stars": 0,
+    "releases": "apps/frappe_seo.json"
+  },
+  {
+    "name": "global_tree_view",
+    "title": "Global Tree View",
+    "description": "Shows the full hierarchy path in link field suggestions for tree DocTypes",
+    "repo": "https://github.com/invento-software-limited/global-tree-search",
+    "logo_url": "https://cloud.frappe.io/files/logo9dee80.webp",
+    "website": "https://invento-software-limited.github.io/global-tree-search/",
+    "documentation": "https://invento-software-limited.github.io/global-tree-search/",
+    "categories": [
+      "Utilities",
+      "Productivity"
+    ],
+    "category": "Utilities",
+    "stars": 0,
+    "releases": "apps/global_tree_view.json"
+  },
+  {
+    "name": "import_lc",
+    "title": "Import LC",
+    "description": "Track import letters of credit inside ERPNext, from PO to invoice",
+    "repo": "https://github.com/invento-software-limited/import-lc",
+    "logo_url": "https://cloud.frappe.io/files/import_lc_logo.webp",
+    "website": "https://invento.com.bd/import-export-lc-management-erpnext/",
+    "documentation": "https://github.com/invento-software-limited/import-lc/blob/version-16/README.md",
+    "categories": [
+      "Accounting",
+      "Business"
+    ],
+    "category": "Extensions",
+    "stars": 0,
+    "releases": "apps/import_lc.json"
   }
 ]

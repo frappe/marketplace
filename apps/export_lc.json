@@ -1,0 +1,15 @@
+{
+  "name": "export_lc",
+  "releases": [
+    {
+      "version": "1.1.0",
+      "branch": "version-16",
+      "commit": "fb090664710cf63db4050c8125457957245c0fe2",
+      "frappe_core": ">=16.0.0-dev,<17.0.0-dev",
+      "dependencies": {
+        "erpnext": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    }
+  ]
+}
