@@ -2,6 +2,16 @@
   "name": "vat_compliance",
   "releases": [
     {
+      "version": "2.3.3",
+      "branch": "version-16",
+      "commit": "cb2fd5497eebd484c1a4da513622b1b495dba310",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
       "version": "2.0.1",
       "branch": "version-16",
       "commit": "4e88a533003542a4c85a4ea7cede39dd1302b7f1",
