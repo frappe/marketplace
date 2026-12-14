@@ -108,7 +108,7 @@
     {
       "version": "2.0.0-dev",
       "branch": "develop",
-      "commit": "443ebd234542c1d5e3b38980525346e47b7738ad",
+      "commit": "35b30f45f96993a3fd22b3a666588ef3580cca14",
       "frappe_core": ">=16.63.0,<=17.0.0-dev",
       "dependencies": {},
       "channel": "nightly"
