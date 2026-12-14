@@ -4,7 +4,7 @@
     {
       "version": "0.0.1",
       "branch": "hotfix",
-      "commit": "18acf89ce91ed96593e614b5bff22d1054efaf00",
+      "commit": "438987ff44c3f73ee588a8ebc226fe90b785aab0",
       "frappe_core": ">=17.0.0-dev,<18.0.0",
       "dependencies": {},
       "channel": "stable"
