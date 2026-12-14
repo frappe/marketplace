@@ -1,0 +1,15 @@
+{
+  "name": "epcforge",
+  "releases": [
+    {
+      "version": "1.1.0",
+      "branch": "version-16",
+      "commit": "7b5351f74c4ef0d35ed5df4ad58ceb8189577e49",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    }
+  ]
+}
