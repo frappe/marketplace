@@ -4,7 +4,7 @@
     {
       "version": "1.1.0",
       "branch": "version-16",
-      "commit": "5b5c9d1667f9af716278e091292820c0197264de",
+      "commit": "5d7edaff5e7bdba7de8ec69604517e929c782f69",
       "frappe_core": ">=16.0.0,<17.0.0",
       "dependencies": {
         "erpnext": ">=16.0.0,<17.0.0"
