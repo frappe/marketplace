@@ -2262,5 +2262,36 @@
     "category": "Developer Tools",
     "stars": 41,
     "releases": "apps/atlas.json"
+  },
+  {
+    "name": "shopify_integration",
+    "title": "Shopify Integration",
+    "description": "Sync Shopify orders to ERPNext with their exact sales tax for TaxJar, and send shipment tracking back to Shopify",
+    "repo": "https://github.com/UnifyXperts/Shopify_Integration",
+    "logo_url": "https://raw.githubusercontent.com/UnifyXperts/Shopify_Integration/version-16/shopify_integration/public/images/logo.svg",
+    "website": "https://github.com/UnifyXperts/Shopify_Integration",
+    "documentation": "https://github.com/UnifyXperts/Shopify_Integration/wiki",
+    "categories": [
+      "E-Commerce",
+      "Integrations"
+    ],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/shopify_integration.json"
+  },
+  {
+    "name": "easypost_shipping",
+    "title": "EasyPost Shipping",
+    "description": "Compare carrier rates, buy labels and track parcels from ERPNext, with EasyPost",
+    "repo": "https://github.com/UnifyXperts/EasyPost_Shipping",
+    "logo_url": "https://raw.githubusercontent.com/UnifyXperts/EasyPost_Shipping/version-16/easypost_shipping/public/images/logo.svg",
+    "website": "https://github.com/UnifyXperts/EasyPost_Shipping",
+    "documentation": "https://github.com/UnifyXperts/EasyPost_Shipping/wiki",
+    "categories": [
+      "Integrations"
+    ],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/easypost_shipping.json"
   }
 ]
