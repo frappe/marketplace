@@ -1,0 +1,15 @@
+{
+  "name": "easypost_shipping",
+  "releases": [
+    {
+      "version": "1.2.0",
+      "branch": "version-16",
+      "commit": "c8721fb491d513ec60069d938a854dbe688e11db",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    }
+  ]
+}
