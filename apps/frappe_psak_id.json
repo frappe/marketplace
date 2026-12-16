@@ -2,6 +2,16 @@
   "name": "frappe_psak_id",
   "releases": [
     {
+      "version": "1.20.2",
+      "branch": "version-16",
+      "commit": "2b326da7731885cd47747bd100e446287adc0dd2",
+      "frappe_core": ">=15.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=15.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
       "version": "1.15.3",
       "branch": "version-16",
       "commit": "367cb4e0440507341c41add74ce951f0a4d61d32",
