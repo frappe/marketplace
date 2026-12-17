@@ -2,6 +2,14 @@
   "name": "churchit",
   "releases": [
     {
+      "version": "0.9.0",
+      "branch": "version-16",
+      "commit": "a6238c37085bab2c030cb9d7e2b060e3404c0b60",
+      "frappe_core": ">=16.35.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
       "version": "0.8.0",
       "branch": "version-16",
       "commit": "8d998915ff82d7c46f62b968b0e71cc089458b42",
