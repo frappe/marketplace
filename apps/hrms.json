@@ -60,6 +60,16 @@
         "erpnext": ">=16.0.0,<17.0.0"
       },
       "channel": "stable"
+    },
+    {
+      "version": "15.64.13",
+      "branch": "version-15",
+      "commit": "96dcfc5da6ce02cfa9fb87e1f056a3e16e9b6cfb",
+      "frappe_core": ">=15.0.0,<16.0.0",
+      "dependencies": {
+        "erpnext": ">=15.0.0,<16.0.0"
+      },
+      "channel": "stable"
     }
   ]
 }
