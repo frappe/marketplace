@@ -2293,5 +2293,21 @@
     "category": "Integrations",
     "stars": 0,
     "releases": "apps/easypost_shipping.json"
+  },
+  {
+    "name": "us_check_printing",
+    "title": "US Check Printing",
+    "description": "Print US checks and their stubs from ERPNext payments, placed to fit your own check paper",
+    "repo": "https://github.com/UnifyXperts/US-Check-Printing",
+    "logo_url": "https://raw.githubusercontent.com/UnifyXperts/US-Check-Printing/version-16/us_check_printing/public/images/logo.svg",
+    "website": "https://github.com/UnifyXperts/US-Check-Printing",
+    "documentation": "https://github.com/UnifyXperts/US-Check-Printing/wiki",
+    "categories": [
+      "Accounting",
+      "Payments"
+    ],
+    "category": "Extensions",
+    "stars": 0,
+    "releases": "apps/us_check_printing.json"
   }
 ]
