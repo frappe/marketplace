@@ -4,10 +4,22 @@
     {
       "version": "17.0.0-dev",
       "branch": "develop",
-      "commit": "8f915f3b15e62421c40450d870432e33487efa67",
+      "commit": "c4379caf7e58d3dce7c345c231e0683fb6194c09",
       "frappe_core": ">=17.0.0-dev,<18.0.0",
-      "dependencies": {},
+      "dependencies": {
+        "erpnext": ">=17.0.0-dev,<18.0.0"
+      },
       "channel": "nightly"
+    },
+    {
+      "version": "16.11.3",
+      "branch": "version-16",
+      "commit": "fe3a98e6b2d65235e32965f75d6fb290fbb99d50",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
     },
     {
       "version": "16.8.1",

@@ -32,6 +32,7 @@ from utils.bench import BUILD_MEMORY_LIMIT_MB, ValidationBench, build_oom_kills,
 
 from pilot.core.app import App
 from pilot.exceptions import AppValidationError, BenchError
+from pilot.integrations.marketplace import Marketplace
 
 FRAPPE_REPO = "https://github.com/frappe/frappe"
 FRAPPE_VERSION_URL = "https://raw.githubusercontent.com/frappe/frappe/{branch}/frappe/__init__.py"
@@ -183,6 +184,8 @@ class GetAppValidator(Validator):
         try:
             app = App.from_repo(bench, self.target["repo"], self.target["branch"])
             self.validate_listed_release(app)
+            if not app.is_marketplace:
+                self.install_release_dependencies(bench)
             # As pilot's own get-app: a marketplace app brings its dependencies, a bare repo does not.
             app.install(commit=self.target["commit"], install_dependencies=app.is_marketplace, on_progress=report)
         except BenchError as exc:
@@ -203,6 +206,12 @@ class GetAppValidator(Validator):
         # As get-app does before validating: the import check resolves against declared apps.
         app.install_required_apps(report)
         app.validate()
+
+    def install_release_dependencies(self, bench) -> None:
+        for name in self.target.get("dependencies", {}):
+            resolver = Marketplace(bench).find_app(name)
+            dependency = App.from_repo(bench, resolver.repo, resolver.branch)
+            dependency.install(commit=resolver.commit, install_dependencies=True, on_progress=report)
 
     def fail_install(self, on_branch: str, exc: BenchError, was_killed: bool) -> None:
         """Pilot's own message, unless the cap killed a build: pilot then reports only a failed

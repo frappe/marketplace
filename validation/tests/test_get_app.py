@@ -1,5 +1,6 @@
 import sys
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
@@ -47,10 +48,10 @@ def get_app(monkeypatch, tmp_path):
     reads `oom_kills` in turn (no kills by default)."""
     monkeypatch.setattr(get_app_check.ValidationBench, "get_fresh_bench", lambda self: "bench")
 
-    def run(app, oom_kills=(0, 0)):
+    def run(app, oom_kills=(0, 0), release=RELEASE, apps=None):
         monkeypatch.setattr(get_app_check, "build_oom_kills", iter(oom_kills).__next__)
-        monkeypatch.setattr(get_app_check.App, "from_repo", lambda bench, repo, branch: app)
-        validator = GetAppValidator(RELEASE, tmp_path)
+        monkeypatch.setattr(get_app_check.App, "from_repo", lambda bench, repo, branch: (apps or {}).get(repo, app))
+        validator = GetAppValidator(release, tmp_path)
         validator._get_app("version-16")
         return validator
 
@@ -74,6 +75,16 @@ def test_listed_release_is_validated_before_get_app(get_app):
         "validate",
         f"install {commit} with dependencies",
     ]
+
+
+def test_unlisted_release_installs_its_listed_dependencies_first(get_app, monkeypatch):
+    erpnext_repo = "https://github.com/frappe/erpnext"
+    resolver = SimpleNamespace(repo=erpnext_repo, branch="version-16", commit="b" * 40)
+    monkeypatch.setattr(get_app_check, "Marketplace", lambda bench: SimpleNamespace(find_app=lambda name: resolver))
+    erpnext, app = FakeApp(is_marketplace=True), FakeApp()
+    get_app(app, release={**RELEASE, "dependencies": {"erpnext": ">=16.0.0,<17.0.0"}}, apps={erpnext_repo: erpnext})
+    assert erpnext.calls == [f"install {'b' * 40} with dependencies"]
+    assert app.calls == [f"install {RELEASE['commit']}"]
 
 
 def test_get_app_failure_is_reported(get_app):

@@ -1,0 +1,27 @@
+{
+  "name": "orboni_payments",
+  "releases": [
+    {
+      "version": "1.0.2",
+      "branch": "version-16",
+      "commit": "fca80469c1a2f097a1a383b35fba365a01b1ef23",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.0.0,<17.0.0",
+        "payments": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
+      "version": "1.0.1",
+      "branch": "version-16",
+      "commit": "98fafaa76c1fc33c3857a871eaa483ba73527df8",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.0.0,<17.0.0",
+        "payments": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    }
+  ]
+}

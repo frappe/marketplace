@@ -1,0 +1,13 @@
+{
+  "name": "global_tree_view",
+  "releases": [
+    {
+      "version": "0.0.2",
+      "branch": "main",
+      "commit": "85ce146334c6b7c73678aed8da6d55383cf0816b",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    }
+  ]
+}
