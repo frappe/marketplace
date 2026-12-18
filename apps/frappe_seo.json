@@ -1,0 +1,15 @@
+{
+  "name": "frappe_seo",
+  "releases": [
+    {
+      "version": "1.0.1",
+      "branch": "version-16",
+      "commit": "8e50958b0c696515b01f5dcd662bfe755d1ab86d",
+      "frappe_core": ">=16.0.0,<=17.0.0",
+      "dependencies": {
+        "blog": ">=0.0.1,<1.0.0"
+      },
+      "channel": "stable"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "ai_resume_shortener",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "branch": "main",
+      "commit": "19fcc81b11cbe4e7e82d851a50208c07ab8656f5",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "hrms": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    }
+  ]
+}
