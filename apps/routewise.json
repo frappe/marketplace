@@ -2,6 +2,16 @@
   "name": "routewise",
   "releases": [
     {
+      "version": "1.0.4",
+      "branch": "version-16",
+      "commit": "8211d7a9459bfdb8f4f2036ecc104675da20b796",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
       "version": "1.0.3",
       "branch": "version-16",
       "commit": "21a799e4265299ee881e03b23bfad25ed551c8a3",
