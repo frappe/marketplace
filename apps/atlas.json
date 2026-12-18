@@ -2,6 +2,14 @@
   "name": "atlas",
   "releases": [
     {
+      "version": "1.4.13",
+      "branch": "hotfix",
+      "commit": "728ed56e147848788d04fabfbb8db833331698e1",
+      "frappe_core": ">=17.0.0-dev,<18.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
       "version": "1.4.12",
       "branch": "hotfix",
       "commit": "82b2e32133943227999676c3c8244b918c2ea58d",
