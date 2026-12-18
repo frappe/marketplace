@@ -1,0 +1,15 @@
+{
+  "name": "routewise",
+  "releases": [
+    {
+      "version": "1.0.2",
+      "branch": "version-16",
+      "commit": "69bdd58781f4382cb0449bba40a6fd3a9e941aba",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    }
+  ]
+}

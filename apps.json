@@ -2309,5 +2309,21 @@
     "category": "Extensions",
     "stars": 0,
     "releases": "apps/us_check_printing.json"
+  },
+  {
+    "name": "routewise",
+    "title": "RouteWise",
+    "description": "Technician routing and scheduling for ERPNext",
+    "repo": "https://github.com/karantarale-tech/routewise",
+    "logo_url": "https://raw.githubusercontent.com/karantarale-tech/routewise/version-16/routewise/public/images/logo.svg",
+    "website": "https://github.com/karantarale-tech/routewise",
+    "documentation": "https://github.com/karantarale-tech/routewise/blob/version-16/docs/wiki/routewise-overview.md",
+    "categories": [
+      "Business",
+      "Productivity"
+    ],
+    "category": "Applications",
+    "stars": 0,
+    "releases": "apps/routewise.json"
   }
 ]
