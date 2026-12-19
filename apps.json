@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3546,
+    "stars": 3554,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -53,7 +53,7 @@
     "documentation": "https://docs.axentor.app/EG%20Compliance/Introduction",
     "categories": [],
     "category": "Compliance",
-    "stars": 28,
+    "stars": 29,
     "releases": "apps/erpnext_egypt_compliance.json"
   },
   {
@@ -208,7 +208,7 @@
       "Healthcare"
     ],
     "category": "Extensions",
-    "stars": 567,
+    "stars": 568,
     "releases": "apps/marley_health.json"
   },
   {
@@ -530,7 +530,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 117,
+    "stars": 118,
     "releases": "apps/banking.json"
   },
   {
@@ -559,7 +559,7 @@
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
     "categories": [],
     "category": "Applications",
-    "stars": 729,
+    "stars": 734,
     "releases": "apps/education.json"
   },
   {
@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 881,
+    "stars": 885,
     "releases": "apps/raven.json"
   },
   {
@@ -667,7 +667,7 @@
       "Website"
     ],
     "category": "Applications",
-    "stars": 470,
+    "stars": 471,
     "releases": "apps/wiki.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 9260,
+    "stars": 9298,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 1059,
+    "stars": 1065,
     "releases": "apps/insights.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2529,
+    "stars": 2536,
     "releases": "apps/builder.json"
   },
   {
@@ -782,7 +782,7 @@
       "Extension"
     ],
     "category": "Applications",
-    "stars": 377,
+    "stars": 378,
     "releases": "apps/lending.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 3487,
+    "stars": 3491,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 4129,
+    "stars": 4153,
     "releases": "apps/crm.json"
   },
   {
@@ -830,7 +830,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 44,
+    "stars": 46,
     "releases": "apps/whatsapp.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 42155,
+    "stars": 42269,
     "releases": "apps/erpnext.json"
   },
   {
@@ -1096,7 +1096,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 93,
+    "stars": 94,
     "releases": "apps/frappe_appointment.json"
   },
   {
@@ -1124,7 +1124,7 @@
       "E-Commerce"
     ],
     "category": "Integrations",
-    "stars": 219,
+    "stars": 220,
     "releases": "apps/ecommerce_integrations.json"
   },
   {
@@ -1387,7 +1387,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 153,
+    "stars": 154,
     "releases": "apps/erpnext_shipping.json"
   },
   {
@@ -1521,7 +1521,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 294,
+    "stars": 296,
     "releases": "apps/india_compliance.json"
   },
   {
@@ -1640,7 +1640,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 133,
+    "stars": 134,
     "releases": "apps/cargo_management.json"
   },
   {
@@ -1701,7 +1701,7 @@
       "Business"
     ],
     "category": "Extensions",
-    "stars": 34,
+    "stars": 35,
     "releases": "apps/propms.json"
   },
   {
@@ -1789,7 +1789,7 @@
     "documentation": null,
     "categories": [],
     "category": "Applications",
-    "stars": 567,
+    "stars": 568,
     "releases": "apps/health.json"
   },
   {
@@ -1851,7 +1851,7 @@
       "Business"
     ],
     "category": "Applications",
-    "stars": 93,
+    "stars": 94,
     "releases": "apps/buzz.json"
   },
   {
@@ -1913,7 +1913,7 @@
       "Hospitality"
     ],
     "category": "Applications",
-    "stars": 136,
+    "stars": 141,
     "releases": "apps/kamra.json"
   },
   {
@@ -2069,9 +2069,12 @@
     "logo_url": "https://raw.githubusercontent.com/Avunu/jwt_bearer_auth/version-16/jwt_bearer_auth/public/images/jwt_bearer_auth-logo.svg",
     "website": "https://avunu.net/open-source/jwt_bearer_auth/",
     "documentation": "https://docs.avunu.net/jwt-bearer-auth/",
-    "categories": ["Authentication", "Security"],
+    "categories": [
+      "Authentication",
+      "Security"
+    ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 7,
     "releases": "apps/jwt_bearer_auth.json"
   },
   {
@@ -2149,7 +2152,7 @@
       "Business"
     ],
     "category": "Applications",
-    "stars": 79,
+    "stars": 81,
     "releases": "apps/commera.json"
   },
   {
@@ -2273,7 +2276,7 @@
       "Infrastructure"
     ],
     "category": "Developer Tools",
-    "stars": 41,
+    "stars": 47,
     "releases": "apps/atlas.json"
   },
   {
@@ -2320,7 +2323,7 @@
       "Payments"
     ],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 1,
     "releases": "apps/us_check_printing.json"
   },
   {
@@ -2336,7 +2339,7 @@
       "Productivity"
     ],
     "category": "Applications",
-    "stars": 0,
+    "stars": 1,
     "releases": "apps/routewise.json"
   }
 ]
