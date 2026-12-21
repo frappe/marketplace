@@ -2,6 +2,16 @@
   "name": "us_check_printing",
   "releases": [
     {
+      "version": "2.0.0",
+      "branch": "version-16",
+      "commit": "fa25f6cc6184d54626c42bf2cdc6938ca2fdebba",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
       "version": "1.0.0",
       "branch": "version-16",
       "commit": "6a7c3b7136af8605e865ab42550dffd2222db98a",
