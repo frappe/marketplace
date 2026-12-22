@@ -2377,5 +2377,21 @@
     "category": "Applications",
     "stars": 0,
     "releases": "apps/routewise.json"
+  },
+  {
+    "name": "presence",
+    "title": "Presence",
+    "description": "Hide chosen users from the live viewer list and view history, by user, DocType and schedule.",
+    "repo": "https://github.com/iamimmanuelraj/presence",
+    "logo_url": "https://raw.githubusercontent.com/iamimmanuelraj/presence/version-16/presence/public/images/presence-logo.png",
+    "website": "https://github.com/iamimmanuelraj/presence",
+    "documentation": "https://github.com/iamimmanuelraj/presence#readme",
+    "categories": [
+      "Privacy",
+      "Utility"
+    ],
+    "category": "Utilities",
+    "stars": 0,
+    "releases": "apps/presence.json"
   }
 ]
