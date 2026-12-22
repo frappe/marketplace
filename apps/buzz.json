@@ -2,6 +2,16 @@
   "name": "buzz",
   "releases": [
     {
+      "version": "2.0.0-beta.12",
+      "branch": "develop",
+      "commit": "ba816ebd56d1166324cb0730967efe11d6e95443",
+      "frappe_core": ">=16.0.0,<18.0.0",
+      "dependencies": {
+        "bwh_payments": ">=0.0.1,<1.0.0"
+      },
+      "channel": "stable"
+    },
+    {
       "version": "2.0.0-beta.4",
       "branch": "develop",
       "commit": "f7d5c14c37b9bd18ef7942b117f88de2fb730388",
