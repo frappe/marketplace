@@ -2,6 +2,86 @@
   "name": "gameplan",
   "releases": [
     {
+      "version": "0.1.62",
+      "branch": "develop",
+      "commit": "68ae1476da87c216d2afcf22ec17661e717d88e8",
+      "frappe_core": ">=16.66.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.61",
+      "branch": "develop",
+      "commit": "98db3a83af49f0c837189d8d0f7cfa12caa7be69",
+      "frappe_core": ">=16.66.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.60",
+      "branch": "develop",
+      "commit": "1124d9c3a2a4799cdf0b2b1d3dff893a8b9b04b3",
+      "frappe_core": ">=16.66.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.59",
+      "branch": "develop",
+      "commit": "eb57231fd663411c6a68ced0d0b46d144214c088",
+      "frappe_core": ">=16.66.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.58",
+      "branch": "develop",
+      "commit": "f4548f7ccb5311339fcd41722b0911fe62d9dc3c",
+      "frappe_core": ">=16.62.0",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.57",
+      "branch": "develop",
+      "commit": "389b8635903fcfacdaf453a4018b5d82ddd0eeee",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.56",
+      "branch": "develop",
+      "commit": "a750d499c2664bb771c1f8687321740c02895666",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.55",
+      "branch": "develop",
+      "commit": "822c3bec7cde74d9711858c4081df2e2999133c7",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.54",
+      "branch": "develop",
+      "commit": "48dd74a92d9be13c6d5e9ba1876b4e911b3c9c46",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
+      "version": "0.1.53",
+      "branch": "develop",
+      "commit": "ee7f3e8fea4abd2369bf71638f4d61d6a0b6d0df",
+      "frappe_core": ">=16.0.0-dev",
+      "dependencies": {},
+      "channel": "stable"
+    },
+    {
       "version": "0.1.52",
       "branch": "develop",
       "commit": "49bb812a652512b2e4554f064c54a884a63bff04",

@@ -2,6 +2,46 @@
   "name": "frappe_psak_id",
   "releases": [
     {
+      "version": "1.28.2",
+      "branch": "version-16",
+      "commit": "cb2a7df1e1c3037be561ddff4629ec17bc2490fb",
+      "frappe_core": ">=15.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=15.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
+      "version": "1.24.4",
+      "branch": "version-16",
+      "commit": "f7aab58f2f95717d3d9094781442af4ee74d4129",
+      "frappe_core": ">=15.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=15.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
+      "version": "1.24.3",
+      "branch": "version-16",
+      "commit": "6178248a547ffb18c1447241507d2abf80854eba",
+      "frappe_core": ">=15.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=15.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
+      "version": "1.20.2",
+      "branch": "version-16",
+      "commit": "2b326da7731885cd47747bd100e446287adc0dd2",
+      "frappe_core": ">=15.0.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=15.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
       "version": "1.15.3",
       "branch": "version-16",
       "commit": "367cb4e0440507341c41add74ce951f0a4d61d32",

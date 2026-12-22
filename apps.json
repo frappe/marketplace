@@ -12,7 +12,7 @@
       "Support"
     ],
     "category": "Applications",
-    "stars": 3184,
+    "stars": 3546,
     "releases": "apps/helpdesk.json"
   },
   {
@@ -27,7 +27,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 27,
     "releases": "apps/telephony.json"
   },
   {
@@ -40,7 +40,7 @@
     "documentation": "https://github.com/navariltd/navari_rfq_opening?tab=readme-ov-file#navari_rfq_opening",
     "categories": [],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 15,
     "releases": "apps/rfq_opening_process.json"
   },
   {
@@ -53,7 +53,7 @@
     "documentation": "https://docs.axentor.app/EG%20Compliance/Introduction",
     "categories": [],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 28,
     "releases": "apps/erpnext_egypt_compliance.json"
   },
   {
@@ -85,7 +85,7 @@
       "Productivity"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 4,
     "releases": "apps/easy_cash.json"
   },
   {
@@ -100,7 +100,7 @@
       "Utility"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 17,
     "releases": "apps/scan_me.json"
   },
   {
@@ -115,7 +115,7 @@
       "Utility"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 5,
     "releases": "apps/sales_warehouse_selector.json"
   },
   {
@@ -131,7 +131,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 17,
     "releases": "apps/uae_erpgulf.json"
   },
   {
@@ -147,7 +147,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 4,
     "releases": "apps/nigeria_compliance_via_digitax.json"
   },
   {
@@ -162,7 +162,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 6,
     "releases": "apps/whatsapp_automation_pro.json"
   },
   {
@@ -177,7 +177,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 36,
     "releases": "apps/projectit.json"
   },
   {
@@ -208,7 +208,7 @@
       "Healthcare"
     ],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 567,
     "releases": "apps/marley_health.json"
   },
   {
@@ -225,7 +225,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 3,
     "releases": "apps/burundi_compliance.json"
   },
   {
@@ -241,7 +241,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 12,
     "releases": "apps/za_local.json"
   },
   {
@@ -256,7 +256,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 8,
     "releases": "apps/navari_cams_biometric.json"
   },
   {
@@ -269,7 +269,7 @@
     "documentation": "https://github.com/Ranganathanfinstien/Frappe-DSC/blob/develop/README.md",
     "categories": [],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 4,
     "releases": "apps/e_sign.json"
   },
   {
@@ -282,7 +282,7 @@
     "documentation": "https://github.com/PravinKumarJ-Finstein/reportStudio/blob/develop/README.md",
     "categories": [],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 6,
     "releases": "apps/report_builder.json"
   },
   {
@@ -297,7 +297,7 @@
       "Themes"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 3,
     "releases": "apps/fintheme_and_sounds.json"
   },
   {
@@ -312,7 +312,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 1,
     "releases": "apps/pinelabs_fin.json"
   },
   {
@@ -327,7 +327,7 @@
       "Extension"
     ],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 3,
     "releases": "apps/visitormanagement.json"
   },
   {
@@ -344,7 +344,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 500,
     "releases": "apps/frappe_whatsapp.json"
   },
   {
@@ -361,7 +361,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 21,
     "releases": "apps/erpnext_mexico_compliance.json"
   },
   {
@@ -377,7 +377,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 2,
     "releases": "apps/vat_compliance.json"
   },
   {
@@ -393,7 +393,7 @@
       "Utilities"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 22,
     "releases": "apps/workboard.json"
   },
   {
@@ -408,7 +408,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 1,
     "releases": "apps/quickbooks_master_sync.json"
   },
   {
@@ -423,7 +423,7 @@
       "Utility"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 5,
     "releases": "apps/frappe_file_merge.json"
   },
   {
@@ -439,7 +439,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 4,
     "releases": "apps/erpnext_portugal.json"
   },
   {
@@ -470,7 +470,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 12,
     "releases": "apps/erpnext_s3_integration.json"
   },
   {
@@ -486,7 +486,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 5,
     "releases": "apps/fbr_e_invoicing.json"
   },
   {
@@ -502,7 +502,7 @@
       "Productivity"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 24,
     "releases": "apps/pospire.json"
   },
   {
@@ -515,7 +515,7 @@
     "documentation": "https://appetech.io/docs/appe",
     "categories": [],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 20,
     "releases": "apps/appe.json"
   },
   {
@@ -530,7 +530,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 117,
     "releases": "apps/banking.json"
   },
   {
@@ -546,7 +546,7 @@
       "Utilities"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 44,
     "releases": "apps/forms_pro.json"
   },
   {
@@ -559,7 +559,7 @@
     "documentation": "https://docs.frappe.io/erpnext/user/manual/en/education",
     "categories": [],
     "category": "Applications",
-    "stars": 536,
+    "stars": 729,
     "releases": "apps/education.json"
   },
   {
@@ -574,7 +574,7 @@
       "Themes"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 36,
     "releases": "apps/saas_theme.json"
   },
   {
@@ -589,7 +589,7 @@
       "Utility"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 3,
     "releases": "apps/bulk_import_export_template.json"
   },
   {
@@ -605,7 +605,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 2,
     "releases": "apps/zikpro_invoice_ocr.json"
   },
   {
@@ -620,7 +620,7 @@
       "AI"
     ],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 343,
     "releases": "apps/frappe_assistant_core.json"
   },
   {
@@ -636,7 +636,7 @@
       "Payments"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 28,
     "releases": "apps/frappe_mpsa_payments.json"
   },
   {
@@ -651,7 +651,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 881,
     "releases": "apps/raven.json"
   },
   {
@@ -667,7 +667,7 @@
       "Website"
     ],
     "category": "Applications",
-    "stars": 408,
+    "stars": 470,
     "releases": "apps/wiki.json"
   },
   {
@@ -684,7 +684,7 @@
       "Productivity"
     ],
     "category": "Applications",
-    "stars": 492,
+    "stars": 537,
     "releases": "apps/gameplan.json"
   },
   {
@@ -700,7 +700,7 @@
       "Human Resources"
     ],
     "category": "Applications",
-    "stars": 8079,
+    "stars": 9260,
     "releases": "apps/hrms.json"
   },
   {
@@ -716,7 +716,7 @@
       "Featured"
     ],
     "category": "Developer Tools",
-    "stars": 946,
+    "stars": 1059,
     "releases": "apps/insights.json"
   },
   {
@@ -732,7 +732,7 @@
       "Website"
     ],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 23,
     "releases": "apps/blog.json"
   },
   {
@@ -749,7 +749,7 @@
       "Website"
     ],
     "category": "Developer Tools",
-    "stars": 2045,
+    "stars": 2529,
     "releases": "apps/builder.json"
   },
   {
@@ -766,7 +766,7 @@
       "Utility"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 172,
     "releases": "apps/mint.json"
   },
   {
@@ -782,7 +782,7 @@
       "Extension"
     ],
     "category": "Applications",
-    "stars": 299,
+    "stars": 377,
     "releases": "apps/lending.json"
   },
   {
@@ -797,7 +797,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 2981,
+    "stars": 3487,
     "releases": "apps/lms.json"
   },
   {
@@ -814,7 +814,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 2819,
+    "stars": 4129,
     "releases": "apps/crm.json"
   },
   {
@@ -830,7 +830,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 25,
+    "stars": 44,
     "releases": "apps/whatsapp.json"
   },
   {
@@ -847,7 +847,7 @@
       "Featured"
     ],
     "category": "Applications",
-    "stars": 35439,
+    "stars": 42155,
     "releases": "apps/erpnext.json"
   },
   {
@@ -863,7 +863,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 54,
     "releases": "apps/erpnext_indonesia_localization.json"
   },
   {
@@ -880,7 +880,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 26,
     "releases": "apps/kenya_compliance_via_slade.json"
   },
   {
@@ -895,7 +895,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 23,
     "releases": "apps/erpnext_australian_localisation.json"
   },
   {
@@ -912,7 +912,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 110,
     "releases": "apps/eu_einvoice.json"
   },
   {
@@ -929,7 +929,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 63,
     "releases": "apps/csf_ke.json"
   },
   {
@@ -944,7 +944,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 100,
     "releases": "apps/erpnext_germany.json"
   },
   {
@@ -960,7 +960,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 32,
     "releases": "apps/myinvois_erpgulf.json"
   },
   {
@@ -976,7 +976,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 72,
     "releases": "apps/frappe_whatsapp_chatbot.json"
   },
   {
@@ -989,7 +989,7 @@
     "documentation": "https://github.com/shridarpatil/whatsapp_chat",
     "categories": [],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 26,
     "releases": "apps/whatsapp_chat.json"
   },
   {
@@ -1005,7 +1005,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 66,
     "releases": "apps/zatca_erpgulf.json"
   },
   {
@@ -1020,7 +1020,7 @@
       "Extension"
     ],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 23,
     "releases": "apps/eps.json"
   },
   {
@@ -1050,7 +1050,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 23,
     "releases": "apps/biometric_integration.json"
   },
   {
@@ -1066,7 +1066,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 30,
     "releases": "apps/offsite_backups.json"
   },
   {
@@ -1081,7 +1081,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 12,
     "releases": "apps/frappe_slack_connector.json"
   },
   {
@@ -1096,7 +1096,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 93,
     "releases": "apps/frappe_appointment.json"
   },
   {
@@ -1109,7 +1109,7 @@
     "documentation": "https://github.com/navariltd/tims_incotex?tab=readme-ov-file#tims_incotex",
     "categories": [],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 1,
     "releases": "apps/tims_incotex.json"
   },
   {
@@ -1124,7 +1124,7 @@
       "E-Commerce"
     ],
     "category": "Integrations",
-    "stars": 185,
+    "stars": 219,
     "releases": "apps/ecommerce_integrations.json"
   },
   {
@@ -1139,7 +1139,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 53,
     "releases": "apps/erpnext_datev.json"
   },
   {
@@ -1152,7 +1152,7 @@
     "documentation": "https://github.com/alyf-de/simple_subscription#simple-subscription",
     "categories": [],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 10,
     "releases": "apps/simple_subscription.json"
   },
   {
@@ -1165,7 +1165,7 @@
     "documentation": "https://github.com/dhwani-ris/frappe-cloud-storage",
     "categories": [],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 10,
     "releases": "apps/multi_cloud_storage.json"
   },
   {
@@ -1180,7 +1180,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 75,
     "releases": "apps/utility_billing.json"
   },
   {
@@ -1196,7 +1196,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 99,
     "releases": "apps/ksa_compliance.json"
   },
   {
@@ -1211,7 +1211,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 34,
     "releases": "apps/email_delivery_service.json"
   },
   {
@@ -1226,7 +1226,7 @@
       "Utilities"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 100,
     "releases": "apps/it_management.json"
   },
   {
@@ -1241,7 +1241,7 @@
       "Productivity"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 13,
     "releases": "apps/working_time.json"
   },
   {
@@ -1256,7 +1256,7 @@
       "Utility"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 30,
     "releases": "apps/pwa_frappe.json"
   },
   {
@@ -1271,7 +1271,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 4,
     "releases": "apps/frappe_msg91_integration.json"
   },
   {
@@ -1287,7 +1287,7 @@
       "Utilities"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 4,
     "releases": "apps/leave_calendar.json"
   },
   {
@@ -1300,7 +1300,7 @@
     "documentation": "https://github.com/resilient-tech/razorpayx-integration/tree/version-15/docs",
     "categories": [],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 26,
     "releases": "apps/razorpayx_integration.json"
   },
   {
@@ -1313,7 +1313,7 @@
     "documentation": "https://github.com/resilient-tech/payments-processor",
     "categories": [],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 18,
     "releases": "apps/payments_processor.json"
   },
   {
@@ -1326,7 +1326,7 @@
     "documentation": "https://github.com/resilient-tech/payment_integration_utils",
     "categories": [],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 17,
     "releases": "apps/payment_integration_utils.json"
   },
   {
@@ -1341,7 +1341,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 5,
     "releases": "apps/uganda_compliance.json"
   },
   {
@@ -1357,7 +1357,7 @@
       "Payments"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 1,
     "releases": "apps/frappe_tingg_payments.json"
   },
   {
@@ -1372,7 +1372,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 25,
     "releases": "apps/frappe_paystack.json"
   },
   {
@@ -1387,7 +1387,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 153,
     "releases": "apps/erpnext_shipping.json"
   },
   {
@@ -1402,7 +1402,7 @@
       "Productivity"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 115,
     "releases": "apps/pdf_on_submit.json"
   },
   {
@@ -1418,7 +1418,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 9,
     "releases": "apps/edocument.json"
   },
   {
@@ -1433,7 +1433,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 9,
     "releases": "apps/sipgate.json"
   },
   {
@@ -1446,7 +1446,7 @@
     "documentation": null,
     "categories": [],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 63,
     "releases": "apps/go1_cms.json"
   },
   {
@@ -1461,7 +1461,7 @@
       "Human Resources"
     ],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 61,
     "releases": "apps/hr_addon.json"
   },
   {
@@ -1489,7 +1489,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 5,
     "releases": "apps/erpnext_sumup.json"
   },
   {
@@ -1504,7 +1504,7 @@
       "Extension"
     ],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 3,
     "releases": "apps/advanced_compliance.json"
   },
   {
@@ -1521,7 +1521,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 294,
     "releases": "apps/india_compliance.json"
   },
   {
@@ -1534,7 +1534,7 @@
     "documentation": "https://github.com/asoral/E-sign-App/blob/master/README.md",
     "categories": [],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 12,
     "releases": "apps/esign_app.json"
   },
   {
@@ -1547,7 +1547,7 @@
     "documentation": "https://github.com/tbocloud/duplicate?tab=readme-ov-file#easy-duplicate-role",
     "categories": [],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 24,
     "releases": "apps/duplicate.json"
   },
   {
@@ -1563,7 +1563,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 8,
     "releases": "apps/erpnext_ec.json"
   },
   {
@@ -1579,7 +1579,7 @@
       "Support"
     ],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 29,
     "releases": "apps/genie.json"
   },
   {
@@ -1594,7 +1594,7 @@
       "Utility"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 3,
     "releases": "apps/fc_site_manager.json"
   },
   {
@@ -1610,7 +1610,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 14,
     "releases": "apps/frappe_openai_integration.json"
   },
   {
@@ -1625,7 +1625,7 @@
       "Utilities"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 20,
     "releases": "apps/nl_attendance_timesheet.json"
   },
   {
@@ -1640,7 +1640,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 133,
     "releases": "apps/cargo_management.json"
   },
   {
@@ -1671,7 +1671,7 @@
       "Utilities"
     ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 8,
     "releases": "apps/meeting_management.json"
   },
   {
@@ -1686,7 +1686,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 2,
     "releases": "apps/email_reminder.json"
   },
   {
@@ -1701,7 +1701,7 @@
       "Business"
     ],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 34,
     "releases": "apps/propms.json"
   },
   {
@@ -1716,7 +1716,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 4,
     "releases": "apps/productivity_next.json"
   },
   {
@@ -1731,7 +1731,7 @@
       "Localization"
     ],
     "category": "Compliance",
-    "stars": 0,
+    "stars": 7,
     "releases": "apps/csf_tz.json"
   },
   {
@@ -1746,7 +1746,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 13,
     "releases": "apps/navari_frappehr_biostar.json"
   },
   {
@@ -1761,7 +1761,7 @@
       "Accounting"
     ],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 39,
     "releases": "apps/check_run.json"
   },
   {
@@ -1772,9 +1772,11 @@
     "logo_url": "https://avatars.githubusercontent.com/u/836974?v=4",
     "website": "https://github.com/frappe/payments",
     "documentation": "https://github.com/frappe/payments/blob/develop/README.md",
-    "categories": ["Integrations"],
+    "categories": [
+      "Integrations"
+    ],
     "category": "Extensions",
-    "stars": 165,
+    "stars": 186,
     "releases": "apps/payments.json"
   },
   {
@@ -1787,7 +1789,7 @@
     "documentation": null,
     "categories": [],
     "category": "Applications",
-    "stars": 501,
+    "stars": 567,
     "releases": "apps/health.json"
   },
   {
@@ -1803,7 +1805,7 @@
       "Communication"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 8,
     "releases": "apps/raven_integration.json"
   },
   {
@@ -1818,7 +1820,7 @@
       "Security"
     ],
     "category": "Utilities",
-    "stars": 1,
+    "stars": 2,
     "releases": "apps/block_administrator.json"
   },
   {
@@ -1833,7 +1835,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 4,
+    "stars": 12,
     "releases": "apps/frappe_microsoft365.json"
   },
   {
@@ -1849,7 +1851,7 @@
       "Business"
     ],
     "category": "Applications",
-    "stars": 0,
+    "stars": 93,
     "releases": "apps/buzz.json"
   },
   {
@@ -1865,7 +1867,7 @@
       "E-Commerce"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 4,
     "releases": "apps/bwh_shipping.json"
   },
   {
@@ -1880,7 +1882,7 @@
       "Security"
     ],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 9,
     "releases": "apps/passkeys.json"
   },
   {
@@ -1896,7 +1898,7 @@
       "Payments"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 6,
     "releases": "apps/bwh_payments.json"
   },
   {
@@ -1911,7 +1913,7 @@
       "Hospitality"
     ],
     "category": "Applications",
-    "stars": 0,
+    "stars": 136,
     "releases": "apps/kamra.json"
   },
   {
@@ -1927,7 +1929,7 @@
       "Non-Profit"
     ],
     "category": "Applications",
-    "stars": 0,
+    "stars": 36,
     "releases": "apps/churchit.json"
   },
   {
@@ -1942,7 +1944,7 @@
       "Integrations"
     ],
     "category": "Integrations",
-    "stars": 0,
+    "stars": 11,
     "releases": "apps/ekyc_india.json"
   },
   {
@@ -1953,9 +1955,11 @@
     "logo_url": "https://raw.githubusercontent.com/frappe/pdf_forms/develop/pdf_forms/public/images/pdf-forms-logo-large.svg",
     "website": "https://github.com/frappe/pdf_forms",
     "documentation": "https://github.com/frappe/pdf_forms/blob/develop/README.md",
-    "categories": ["Utilities"],
+    "categories": [
+      "Utilities"
+    ],
     "category": "Utilities",
-    "stars": 0,
+    "stars": 17,
     "releases": "apps/pdf_forms.json"
   },
   {
@@ -1966,7 +1970,10 @@
     "logo_url": "https://raw.githubusercontent.com/photexnp/nepali_calendar/develop/nepali_calendar/public/images/logo.svg",
     "website": "https://github.com/photexnp/nepali_calendar",
     "documentation": "https://github.com/photexnp/nepali_calendar/blob/develop/README.md",
-    "categories": ["Localization", "Utilities"],
+    "categories": [
+      "Localization",
+      "Utilities"
+    ],
     "category": "Utilities",
     "stars": 0,
     "releases": "apps/nepali_calendar.json"
@@ -2003,7 +2010,7 @@
       "Website"
     ],
     "category": "Extensions",
-    "stars": 0,
+    "stars": 3,
     "releases": "apps/login_studio.json"
   },
   {
@@ -2014,7 +2021,11 @@
     "logo_url": "https://raw.githubusercontent.com/thinkspedia/frappe_psak_id/version-16/frappe_psak_id/public/images/psak-id-marketplace.svg",
     "website": "https://thinkspedia.id",
     "documentation": "https://github.com/thinkspedia/frappe_psak_id#readme",
-    "categories": ["Accounting", "Localization", "Compliance"],
+    "categories": [
+      "Accounting",
+      "Localization",
+      "Compliance"
+    ],
     "category": "Compliance",
     "stars": 0,
     "releases": "apps/frappe_psak_id.json"
@@ -2031,7 +2042,7 @@
       "Developer"
     ],
     "category": "Developer Tools",
-    "stars": 0,
+    "stars": 13,
     "releases": "apps/frappe_config_pack.json"
   },
   {
@@ -2049,6 +2060,35 @@
     "category": "Extensions",
     "stars": 0,
     "releases": "apps/closeout.json"
+  },
+  {
+    "name": "jwt_bearer_auth",
+    "title": "JWT Bearer Authentication",
+    "description": "JWT single sign-on for Frappe via Cloudflare Access or another JWKS provider",
+    "repo": "https://github.com/Avunu/jwt_bearer_auth",
+    "logo_url": "https://raw.githubusercontent.com/Avunu/jwt_bearer_auth/version-16/jwt_bearer_auth/public/images/jwt_bearer_auth-logo.svg",
+    "website": "https://avunu.net/open-source/jwt_bearer_auth/",
+    "documentation": "https://docs.avunu.net/jwt-bearer-auth/",
+    "categories": ["Authentication", "Security"],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/jwt_bearer_auth.json"
+  },
+  {
+    "name": "cloudflare_email_delivery",
+    "title": "Cloudflare Email Delivery",
+    "description": "Send and receive Frappe email through Cloudflare, with no SMTP or IMAP server",
+    "repo": "https://github.com/Avunu/cloudflare_email_delivery",
+    "logo_url": "https://raw.githubusercontent.com/Avunu/cloudflare_email_delivery/version-16/cloudflare_email_delivery/public/images/cloudflare_email_delivery-logo.svg",
+    "website": "https://avunu.net/open-source/cloudflare_email_delivery/",
+    "documentation": "https://docs.avunu.net/cloudflare-email-delivery/",
+    "categories": [
+      "Email",
+      "Communication"
+    ],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/cloudflare_email_delivery.json"
   },
   {
     "name": "orboni_payments",
@@ -2104,5 +2144,238 @@
     "category": "Integrations",
     "stars": 0,
     "releases": "apps/petpooja.json"
+  },
+  {
+    "name": "frappe_books",
+    "title": "Frappe Books",
+    "description": "Simple accounting, invoicing and point of sale for small businesses",
+    "repo": "https://github.com/frappe/frappe-books",
+    "logo_url": "https://raw.githubusercontent.com/frappe/frappe-books/develop/frappe_books/public/pwa/icon-512.png",
+    "website": "https://frappe.io/books",
+    "documentation": "https://docs.frappe.io/books",
+    "categories": [
+      "Accounting"
+    ],
+    "category": "Applications",
+    "stars": 105,
+    "releases": "apps/frappe_books.json"
+  },
+  {
+    "name": "sketchboard",
+    "title": "Sketchboard",
+    "description": "Excalidraw whiteboards inside the Frappe desk",
+    "repo": "https://github.com/jeshani/sketchboard",
+    "logo_url": "https://raw.githubusercontent.com/jeshani/sketchboard/main/sketchboard/public/images/logo.png",
+    "website": "https://github.com/jeshani/sketchboard",
+    "documentation": "https://github.com/jeshani/sketchboard/blob/main/README.md",
+    "categories": [
+      "Productivity"
+    ],
+    "category": "Utilities",
+    "stars": 4,
+    "releases": "apps/sketchboard.json"
+  },
+  {
+    "name": "commera",
+    "title": "Commera",
+    "description": "Open Source E-commerce Platform, powered by ERPNext",
+    "repo": "https://github.com/bwhtech/commera",
+    "logo_url": "https://raw.githubusercontent.com/bwhtech/commera/develop/commera/public/images/commera.svg",
+    "website": "https://github.com/bwhtech/commera",
+    "documentation": "https://docs.bwh.tech/commera",
+    "categories": [
+      "E-Commerce",
+      "Business"
+    ],
+    "category": "Applications",
+    "stars": 79,
+    "releases": "apps/commera.json"
+  },
+  {
+    "name": "ai_resume_shortener",
+    "title": "AI Resume Shortener",
+    "description": "AI-powered resume screening, ATS scoring and interview questions for Frappe HR",
+    "repo": "https://github.com/invento-software-limited/ai_resume_shortener",
+    "logo_url": "https://cloud.frappe.io/files/logoc6b1c9.webp",
+    "website": "https://invento-software-limited.github.io/ai_resume_shortener/",
+    "documentation": "https://invento-software-limited.github.io/ai_resume_shortener/",
+    "categories": [
+      "Human Resources",
+      "AI"
+    ],
+    "category": "Extensions",
+    "stars": 0,
+    "releases": "apps/ai_resume_shortener.json"
+  },
+  {
+    "name": "company_global_filter",
+    "title": "Company Global Filter",
+    "description": "Automatically applies company-level filters across Frappe and ERPNext",
+    "repo": "https://github.com/invento-software-limited/Company-Global-Filter",
+    "logo_url": "https://cloud.frappe.io/files/logo-cgf-removebg-preview.webp",
+    "website": "https://invento-software-limited.github.io/Company-Global-Filter/",
+    "documentation": "https://invento-software-limited.github.io/Company-Global-Filter/",
+    "categories": [
+      "Utilities"
+    ],
+    "category": "Utilities",
+    "stars": 10,
+    "releases": "apps/company_global_filter.json"
+  },
+  {
+    "name": "epcforge",
+    "title": "EPCForge: BOQ & Project Control for ERPNext",
+    "description": "Connect BOQs, project tasks, material requests and milestone billing in ERPNext",
+    "repo": "https://github.com/invento-software-limited/epcforge",
+    "logo_url": "https://cloud.frappe.io/files/epcforge-icon-contrast.webp",
+    "website": "https://invento.com.bd/epcforge-erpnext-boq-project-control/",
+    "documentation": "https://invento-software-limited.github.io/epcforge/",
+    "categories": [
+      "Business"
+    ],
+    "category": "Extensions",
+    "stars": 9,
+    "releases": "apps/epcforge.json"
+  },
+  {
+    "name": "export_lc",
+    "title": "Export LC",
+    "description": "Track export and back to back LCs inside ERPNext, end to end",
+    "repo": "https://github.com/invento-software-limited/export-lc",
+    "logo_url": "https://cloud.frappe.io/files/export_lc_logo.webp",
+    "website": "https://invento.com.bd/import-export-lc-management-erpnext/",
+    "documentation": "https://github.com/invento-software-limited/export-lc/blob/version-16/README.md",
+    "categories": [
+      "Accounting",
+      "Business"
+    ],
+    "category": "Extensions",
+    "stars": 1,
+    "releases": "apps/export_lc.json"
+  },
+  {
+    "name": "frappe_seo",
+    "title": "Frappe SEO",
+    "description": "All-in-one SEO suite for Frappe websites",
+    "repo": "https://github.com/invento-software-limited/frappe_seo",
+    "logo_url": "https://cloud.frappe.io/files/seo_logo.webp",
+    "website": "https://invento-software-limited.github.io/frappe_seo/",
+    "documentation": "https://invento-software-limited.github.io/frappe_seo/",
+    "categories": [
+      "Website"
+    ],
+    "category": "Extensions",
+    "stars": 2,
+    "releases": "apps/frappe_seo.json"
+  },
+  {
+    "name": "global_tree_view",
+    "title": "Global Tree View",
+    "description": "Shows the full hierarchy path in link field suggestions for tree DocTypes",
+    "repo": "https://github.com/invento-software-limited/global-tree-search",
+    "logo_url": "https://cloud.frappe.io/files/logo9dee80.webp",
+    "website": "https://invento-software-limited.github.io/global-tree-search/",
+    "documentation": "https://invento-software-limited.github.io/global-tree-search/",
+    "categories": [
+      "Utilities",
+      "Productivity"
+    ],
+    "category": "Utilities",
+    "stars": 0,
+    "releases": "apps/global_tree_view.json"
+  },
+  {
+    "name": "import_lc",
+    "title": "Import LC",
+    "description": "Track import letters of credit inside ERPNext, from PO to invoice",
+    "repo": "https://github.com/invento-software-limited/import-lc",
+    "logo_url": "https://cloud.frappe.io/files/import_lc_logo.webp",
+    "website": "https://invento.com.bd/import-export-lc-management-erpnext/",
+    "documentation": "https://github.com/invento-software-limited/import-lc/blob/version-16/README.md",
+    "categories": [
+      "Accounting",
+      "Business"
+    ],
+    "category": "Extensions",
+    "stars": 1,
+    "releases": "apps/import_lc.json"
+  },
+  {
+    "name": "atlas",
+    "title": "Atlas",
+    "description": "Virtual machine management for Frappe Cloud",
+    "repo": "https://github.com/frappe/atlas",
+    "logo_url": "https://raw.githubusercontent.com/frappe/atlas/develop/.github/assets/logo.svg",
+    "website": "https://github.com/frappe/atlas",
+    "documentation": "https://frappe.github.io/atlas/",
+    "categories": [
+      "Infrastructure"
+    ],
+    "category": "Developer Tools",
+    "stars": 41,
+    "releases": "apps/atlas.json"
+  },
+  {
+    "name": "shopify_integration",
+    "title": "Shopify Integration",
+    "description": "Sync Shopify orders to ERPNext with their exact sales tax for TaxJar, and send shipment tracking back to Shopify",
+    "repo": "https://github.com/UnifyXperts/Shopify_Integration",
+    "logo_url": "https://raw.githubusercontent.com/UnifyXperts/Shopify_Integration/version-16/shopify_integration/public/images/logo.svg",
+    "website": "https://github.com/UnifyXperts/Shopify_Integration",
+    "documentation": "https://github.com/UnifyXperts/Shopify_Integration/wiki",
+    "categories": [
+      "E-Commerce",
+      "Integrations"
+    ],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/shopify_integration.json"
+  },
+  {
+    "name": "easypost_shipping",
+    "title": "EasyPost Shipping",
+    "description": "Compare carrier rates, buy labels and track parcels from ERPNext, with EasyPost",
+    "repo": "https://github.com/UnifyXperts/EasyPost_Shipping",
+    "logo_url": "https://raw.githubusercontent.com/UnifyXperts/EasyPost_Shipping/version-16/easypost_shipping/public/images/logo.svg",
+    "website": "https://github.com/UnifyXperts/EasyPost_Shipping",
+    "documentation": "https://github.com/UnifyXperts/EasyPost_Shipping/wiki",
+    "categories": [
+      "Integrations"
+    ],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/easypost_shipping.json"
+  },
+  {
+    "name": "us_check_printing",
+    "title": "US Check Printing",
+    "description": "Print US checks and their stubs from ERPNext payments, placed to fit your own check paper",
+    "repo": "https://github.com/UnifyXperts/US-Check-Printing",
+    "logo_url": "https://raw.githubusercontent.com/UnifyXperts/US-Check-Printing/version-16/us_check_printing/public/images/logo.svg",
+    "website": "https://github.com/UnifyXperts/US-Check-Printing",
+    "documentation": "https://github.com/UnifyXperts/US-Check-Printing/wiki",
+    "categories": [
+      "Accounting",
+      "Payments"
+    ],
+    "category": "Extensions",
+    "stars": 0,
+    "releases": "apps/us_check_printing.json"
+  },
+  {
+    "name": "routewise",
+    "title": "RouteWise",
+    "description": "Technician routing and scheduling for ERPNext",
+    "repo": "https://github.com/karantarale-tech/routewise",
+    "logo_url": "https://raw.githubusercontent.com/karantarale-tech/routewise/version-16/routewise/public/images/logo.svg",
+    "website": "https://github.com/karantarale-tech/routewise",
+    "documentation": "https://github.com/karantarale-tech/routewise/blob/version-16/docs/wiki/routewise-overview.md",
+    "categories": [
+      "Business",
+      "Productivity"
+    ],
+    "category": "Applications",
+    "stars": 0,
+    "releases": "apps/routewise.json"
   }
 ]

@@ -1,0 +1,13 @@
+{
+  "name": "company_global_filter",
+  "releases": [
+    {
+      "version": "2.0.0",
+      "branch": "version-16",
+      "commit": "d57fc176d4227bd943e0a73c28253fe083ab1de4",
+      "frappe_core": ">=16.0.0,<=17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    }
+  ]
+}

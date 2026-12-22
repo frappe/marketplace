@@ -4,12 +4,22 @@
     {
       "version": "17.0.0-dev",
       "branch": "develop",
-      "commit": "25d3842f1ed7d3a1f34e8a51fe26330d0c574b5d",
+      "commit": "d6a884eb24ab4e61c32ee6b7d97249943cf9c314",
       "frappe_core": ">=17.0.0-dev,<18.0.0",
       "dependencies": {
         "erpnext": ">=17.0.0-dev,<18.0.0"
       },
       "channel": "nightly"
+    },
+    {
+      "version": "16.60.3",
+      "branch": "version-16",
+      "commit": "5853ecbd9564134305cd8ea47323f2c273f4840a",
+      "frappe_core": ">=16.60.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.50.0,<17.0.0"
+      },
+      "channel": "stable"
     },
     {
       "version": "16.60.1",
@@ -20,6 +30,16 @@
         "erpnext": ">=16.50.0,<17.0.0"
       },
       "channel": "stable"
+    },
+    {
+      "version": "16.60.1",
+      "branch": "version-16-hotfix",
+      "commit": "6bb2eacc6fc676df4511fd065cf76876fdfcdd9e",
+      "frappe_core": ">=16.60.0,<17.0.0",
+      "dependencies": {
+        "erpnext": ">=16.50.0,<17.0.0"
+      },
+      "channel": "nightly"
     },
     {
       "version": "16.60.0",
@@ -38,16 +58,6 @@
       "frappe_core": ">=16.0.0,<17.0.0",
       "dependencies": {
         "erpnext": ">=16.0.0,<17.0.0"
-      },
-      "channel": "stable"
-    },
-    {
-      "version": "15.64.2",
-      "branch": "version-15",
-      "commit": "2238ff627439b0ca0b02badbebed7ffd00273637",
-      "frappe_core": ">=15.0.0,<16.0.0",
-      "dependencies": {
-        "erpnext": ">=15.0.0,<16.0.0"
       },
       "channel": "stable"
     }

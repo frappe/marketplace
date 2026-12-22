@@ -6,13 +6,18 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   stars:
     runs-on: ubuntu-22.04
+    concurrency:
+      group: refresh-stars
+
     steps:
       - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.MARKETPLACE_PR_TOKEN }}
 
       - uses: actions/setup-python@v5
         with:
@@ -22,9 +27,17 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
 
-      - run: |
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ secrets.MARKETPLACE_PR_TOKEN }}
+          BRANCH: chore/refresh-stars
+        run: |
           git diff --quiet apps.json && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git commit -am "chore: refresh stars"
-          git push
+          git checkout -B "$BRANCH"
+          git commit -qam "chore: refresh stars"
+          git push -qf origin "$BRANCH"
+          number=$(gh pr list --head "$BRANCH" --base main --state open --json number --jq '.[0].number // empty')
+          [ -n "$number" ] && exit 0
+          gh pr create --title "chore: refresh stars" --body "Daily star counts from GitHub." --base main --head "$BRANCH"
