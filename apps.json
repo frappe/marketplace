@@ -2393,5 +2393,21 @@
     "category": "Utilities",
     "stars": 0,
     "releases": "apps/presence.json"
+  },
+  {
+    "name": "filemoor",
+    "title": "FileMoor",
+    "description": "Keep the files of Frappe and ERPNext in your own S3 bucket, with private files kept private",
+    "repo": "https://github.com/UnifyXperts/FileMoor",
+    "logo_url": "https://raw.githubusercontent.com/UnifyXperts/FileMoor/version-16/filemoor/public/images/logo.svg",
+    "website": "https://github.com/UnifyXperts/FileMoor",
+    "documentation": "https://github.com/UnifyXperts/FileMoor/wiki",
+    "categories": [
+      "Integrations",
+      "Utilities"
+    ],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/filemoor.json"
   }
 ]
