@@ -1,0 +1,13 @@
+{
+  "name": "filemoor",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "branch": "version-16",
+      "commit": "c15c548339796fa50b7fcb1a9ec37796d06921e9",
+      "frappe_core": ">=16.0.0,<17.0.0",
+      "dependencies": {},
+      "channel": "stable"
+    }
+  ]
+}
