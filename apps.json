@@ -2409,5 +2409,21 @@
     "category": "Integrations",
     "stars": 0,
     "releases": "apps/filemoor.json"
+  },
+  {
+    "name": "arabybot",
+    "title": "ArabyBot",
+    "description": "Send WhatsApp templates from any document: invoices with their PDF, orders, payments and reminders",
+    "repo": "https://github.com/arabybot/frappe-arabybot",
+    "logo_url": "https://arabybot.com/assets/img/play-icon-512.png",
+    "website": "https://arabybot.com/integrations/erpnext",
+    "documentation": "https://github.com/arabybot/frappe-arabybot/blob/main/README.md",
+    "categories": [
+      "Integrations",
+      "Communication"
+    ],
+    "category": "Integrations",
+    "stars": 0,
+    "releases": "apps/arabybot.json"
   }
 ]
