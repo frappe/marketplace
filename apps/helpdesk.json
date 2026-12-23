@@ -12,6 +12,16 @@
       "channel": "nightly"
     },
     {
+      "version": "16.4.0",
+      "branch": "version-16",
+      "commit": "251c77ee432d943c5bba371a517c7b3c858e8346",
+      "frappe_core": ">=16.68.0,<17.0.0",
+      "dependencies": {
+        "telephony": ">=0.0.1,<1.0.0"
+      },
+      "channel": "stable"
+    },
+    {
       "version": "16.3.0",
       "branch": "version-16",
       "commit": "937f42f453c59e0ab4267360a50b687f6d5b3f45",
