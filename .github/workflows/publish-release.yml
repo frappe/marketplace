@@ -18,6 +18,16 @@ name: Publish Release
 #
 # `registry_token` is a token that can push a branch to a fork of this repo
 # and open a PR (a fine-grained PAT or a GitHub App installation token).
+#
+# To avoid a stored token, pass `client_id` instead. The GitHub App must be
+# installed on this repo and have a workload federation policy for the
+# calling workflow, and the calling job needs these permissions:
+#
+#       permissions:
+#         contents: read
+#         id-token: write
+#       with:
+#         client_id: ${{ vars.MY_APP_CLIENT_ID }}
 
 on:
   workflow_call:
@@ -40,9 +50,14 @@ on:
         required: false
         type: string
         default: stable
+      client_id:
+        description: GitHub App client ID, used instead of registry_token
+        required: false
+        type: string
+        default: ""
     secrets:
       registry_token:
-        required: true
+        required: false
 
 jobs:
   publish:
@@ -54,6 +69,17 @@ jobs:
       cancel-in-progress: true
 
     steps:
+      - name: Get a GitHub App token
+        id: app-token
+        if: inputs.client_id != ''
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ inputs.client_id }}
+          owner: frappe
+          repositories: marketplace
+          permission-contents: write
+          permission-pull-requests: write
+
       - name: Check out the app at the commit to advertise
         uses: actions/checkout@v4
         with:
@@ -64,7 +90,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: frappe/marketplace
-          token: ${{ secrets.registry_token }}
+          token: ${{ steps.app-token.outputs.token || secrets.registry_token }}
           path: registry
 
       - uses: actions/setup-python@v5
@@ -88,7 +114,7 @@ jobs:
       # opening another, and the check's own concurrency cancels the old run.
       - name: Open or update the pull request
         env:
-          GH_TOKEN: ${{ secrets.registry_token }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token || secrets.registry_token }}
           APP: ${{ inputs.app }}
           BRANCH: ${{ inputs.branch }}
           COMMIT: ${{ inputs.commit || github.sha }}
