@@ -20,7 +20,7 @@
     {
       "version": "15.0.1",
       "branch": "version-15",
-      "commit": "5e4913f9793bd00928c1a1a962a7b3fd22f5003f",
+      "commit": "83159829c66b69eb36434feb7218808f98b91c37",
       "frappe_core": ">=15.0.0,<16.0.0",
       "dependencies": {},
       "channel": "stable"
