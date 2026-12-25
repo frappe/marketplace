@@ -2,6 +2,16 @@
   "name": "kamra",
   "releases": [
     {
+      "version": "2.8.13",
+      "branch": "main",
+      "commit": "4cbbfd77dcb05a4f3c6b5a3d2a4bd7926fb1f410",
+      "frappe_core": ">=16.50.0,<17.0.0",
+      "dependencies": {
+        "payments": ">=16.0.0,<17.0.0"
+      },
+      "channel": "stable"
+    },
+    {
       "version": "2.8.2",
       "branch": "main",
       "commit": "28402b89979b85097cbacec24496aaf68ffb32c4",
