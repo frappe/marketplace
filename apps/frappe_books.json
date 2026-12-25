@@ -4,7 +4,7 @@
     {
       "version": "17.0.0-dev",
       "branch": "develop",
-      "commit": "2c999dbd4771d343adca9f3a5da951d2c2132cb6",
+      "commit": "c460f11fa885e97a1d02404ade2cbf6f4b5d4e07",
       "frappe_core": ">=17.0.0-dev,<18.0.0",
       "dependencies": {},
       "channel": "nightly"
